@@ -193,11 +193,11 @@ Mutter/Mama/Mutti Mama|mensch.lang+schuerze|#e2705a #4a4a6a #e9b489 #6a3a1e||koc
 Vater/Papa|mensch.schnauz|#4a7a5a #3a3a4a #e9b489 #4a2a18
 Trapper/Gigolo/Player|mensch.sonne+kette|#f4f0ff #22242e #e0a880 #15101f
 Driller/Dadash|mensch.ninja+kette|#22252e #2f3340 #e0a880 #6a4022
-Rapper/Gangsterrapper/MC|mensch.kappe+kette+bart|#e2372e #22242e #b87a52 #111||musik
-Gangster/Mafioso/Mafiaboss/Pate|mensch.zylinder+sonne+boese|#3a3a4a #2a2a38 #e9b489 #222||schuss geldgeil
-Türsteher/Bouncer/Security|mensch.glatze+sonne+boese|#15151f #15151f #d9a27a|58x106|schwer
-Barkeeper/Kellner|mensch.schnauz+weste|#f4f4f4 #22242e #e9b489 #3a2417
-DJ|mensch.kappe+sonne|#a03ae8 #22242e #d9a27a #22f||musik tanz
+Rapper/Gangsterrapper/MC|mensch.kappe+kette+bart|#e2372e #22242e #b87a52 #111||musik dienst-studio
+Gangster/Mafioso/Mafiaboss/Pate|mensch.zylinder+sonne+boese|#3a3a4a #2a2a38 #e9b489 #222||schuss geldgeil dienst-boss
+Türsteher/Bouncer/Security|mensch.glatze+sonne+boese|#15151f #15151f #d9a27a|58x106|schwer dienst-security
+Barkeeper/Kellner|mensch.schnauz+weste|#f4f4f4 #22242e #e9b489 #3a2417||dienst-bar
+DJ|mensch.kappe+sonne|#a03ae8 #22242e #d9a27a #22f||musik tanz dienst-club
 Tänzer/Tänzerin/Partygast|mensch.afro|#ff5aa8 #ffd23f #b87a52 #2a1a14||tanz
 Rockstar/Punk/Metalhead|mensch.iro|#22242e #a02a2a #f0c8a8 #ff3a8a||musik
 Sänger/Sängerin|mensch.lang|#ffd23f #ff5aa8 #e9b489 #4a2a18||musik
@@ -215,19 +215,19 @@ Schamane/Häuptling|mensch.lang+stab|#b8602a #8a5a3a #c88a5a #22202e||heilt magi
 König|mensch.krone+umhang+bart|#a03ad8 #4a2a6a #f0c8a8 #e2372e|50x100|geld
 Königin/Prinzessin|mensch.krone+robe+lang|#ff8ad0 #333 #f0c8a8 #ffe08a|48x100|geld
 Prinz|mensch.krone+umhang|#4a8ad8 #fff #f0c8a8 #2a5ab8||geld
-Arzt/Ärztin/Doktor/Sanitäter|mensch.brille|#fff #7ab8d8 #e9b489 #4a2a18||heilt
+Arzt/Ärztin/Doktor/Sanitäter|mensch.brille|#fff #7ab8d8 #e9b489 #4a2a18||heilt dienst-arzt
 Krankenschwester/Pfleger|mensch.lang+kappe|#fff #fff #e9b489 #e2475f||heilt
-Zahnarzt|mensch.brille|#cff0f0 #fff #d9a27a #22202e||heilt
-Koch/Bäcker|mensch.koch+schnauz|#fff #445 #e9b489 #5a3a22||kocht
+Zahnarzt|mensch.brille|#cff0f0 #fff #d9a27a #22202e||heilt dienst-arzt
+Koch/Bäcker|mensch.koch+schnauz|#fff #445 #e9b489 #5a3a22||kocht dienst-essen
 Bauer/Landwirt|mensch.cowboy+bart|#3a6ab8 #3a6ab8 #e9b489 #c8a04a||werkzeug
 Gärtner|mensch.cowboy+schuerze|#5aa84a #5a4a3a #d9a27a #c8a04a||gaertner
 Feuerwehrmann/Feuerwehrfrau|mensch.helm|#e2372e #33333f #e9b489 #ffd23f||wasser
 Bauarbeiter/Handwerker|mensch.helm+weste|#ff8a1a #3a5a9a #d9a27a #ffe14d||werkzeug
-Mechaniker/Klempner|mensch.kappe+schnauz|#3a5ab8 #3a5ab8 #e9b489 #334||werkzeug
+Mechaniker/Klempner|mensch.kappe+schnauz|#3a5ab8 #3a5ab8 #e9b489 #334||werkzeug dienst-werkstatt
 Astronaut/Kosmonaut/Raumfahrer|mensch.helm|#f0f4ff #d0d8ea #e9b489 #fff|52x100|technik
 Wissenschaftler/Professor/Forscher|mensch.kittel+brille+afro|#fff #445 #f0c8a8 #dfe6f2||technik
 Lehrer/Lehrerin|mensch.brille|#8a6a4a #445 #e9b489 #6a4a2a
-Richter/Anwalt|mensch.robe+afro|#22202e #22202e #e9b489 #e8ecf4
+Richter/Anwalt|mensch.robe+afro|#22202e #22202e #e9b489 #e8ecf4||dienst-anwalt
 Politiker/Präsident/Kanzler|mensch.krawatte|#2a3a6a #2a3a6a #f0c8a8 #aab||geldgeil
 Priester/Papst/Mönch|mensch.robe+glatze|#7a4a2a #333 #e9b489||heilt
 Geschäftsmann/Chef/Banker/Millionär|mensch.zylinder+schnauz|#2a2f3a #2a2f3a #e9b489 #22202e||geld geldgeil

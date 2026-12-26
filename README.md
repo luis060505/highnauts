@@ -2,7 +2,9 @@
 
 Ein Koop-Wortspiel für zwei: Wort eintippen, Ding erscheint, Chaos entsteht. Für Erwachsene.
 
-- Rund 1.100 gezeichnete Dinge, über 2.300 Wörter und 260 Adjektive, frei kombinierbar: „riesiger brennender Hund“, „Hanfkatze“, „drei Zombies und ein Panzer“.
+- Über 1.200 gezeichnete Dinge, rund 2.700 Wörter und über 350 Adjektive, frei kombinierbar: „riesiger brennender Hund“, „Hanfkatze“, „drei Zombies und ein Panzer“.
+- Kampf: Kombos, Nah- und Schusswaffen mit Magazin, Ausweichrolle, Weste, Fahndungssterne, Wellen mit Endboss und auf Wunsch Duelle.
+- Ein Nutzen-Knopf für alles: rauchen, trinken, ernten, knacken, reingehen. Über 30 Dienste im Viertel gegen Spielgeld.
 - Unbekannte Wörter bastelt ihr im Spiel selbst (Form, Farben, Eigenschaften). Sie gelten danach für beide.
 - 10 Missionen, die nur laufen, wenn **Luis und Jimmy** beide online sind. Dazu ein freies Spiel.
 - Beide Figuren sind frei anpassbar und am Konto gespeichert.
@@ -69,7 +71,10 @@ python -m unittest discover tests
 | `daten/adjektive.txt` | Adjektive und ihre Wirkung |
 | `woerter.py` | Deutscher Parser, Zusammensetzungen, eigene Wörter |
 | `spiel.py` | Simulation und Regeln (30 Schritte/s, max. 80 Dinge) |
+| `aktionen.py` | Kämpfen, Benutzen, Dienste, Wellen, Fahndung |
+| `dienste.py` | Angebote, Preise, Sprüche, Startviertel, Gegnerwellen |
 | `missionen.py` | Missionen und freie Welt |
 | `app.py` | Konten, Speicherung, Live-Verbindung |
 | `static/zeichnen.js` | Zeichenbaukasten für alle Dinge |
 | `static/figur.js`, `ton.js`, `spiel.js` | Spielfiguren, Klang, Steuerung und Anzeige |
+| `static/aktion.js` | Animationen, Kampfsteuerung, Dienst-Fenster |

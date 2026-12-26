@@ -1,0 +1,146 @@
+; ---- MILIEU: LEUTE (alle erwachsen). dienst-xyz verweist auf dienste.py ----
+#mensch|#33343f #22242e #d9a27a #22202e|44x96|lebt mensch
+Zuhälter/Lude/Loddel/Kiezgröße|mensch.cowboy+sonne+kette|#a03ae8 #5a1a7a #d9a27a #5a1a7a|46x98|dienst-rotlicht geldgeil
+Escort/Escortdame/Callgirl/Begleitung/Begleiter/Callboy|mensch.lang+robe|#c8243a #333 #e9b489 #2a1a14||dienst-rotlicht liebe
+Straßenschläger/Schlägertyp/Hooligan/Prügelknabe|mensch.muetze+boese|#4a5a3a #33415c #e9b489 #22202e|48x98|waffe
+Geldeintreiber/Inkasso/Inkassotyp|mensch.glatze+sonne+boese+kette|#22242e #22242e #d9a27a|58x104|waffe dienst-inkasso
+Bodyguard/Leibwächter/Personenschützer|mensch.glatze+sonne+krawatte|#22242e #22242e #b87a52|56x104|waffe dienst-security
+Kredithai/Zinshai/Geldverleiher|mensch.schnauz+sonne+kette|#5a4a2a #33343f||dienst-kredit geldgeil
+Geldwäscher|mensch.brille+krawatte|#5a8aa8 #33343f||dienst-waesche geldgeil
+Hehler/Schwarzmarkthändler|mensch.cowboy+bart|#5a4a3a #33343f #d9a27a #3a3028||dienst-hehler geldgeil
+Pfandleiher|mensch.brille+schnauz+weste|#8a5a2a #33343f||dienst-hehler
+Waffenschieber/Waffendealer/Waffenhändler|mensch.muetze+sonne+bart|#4a5a3a #3a4a3a #d9a27a #2a2a22||dienst-waffen geldgeil
+Schmuggler/Schieber|mensch.muetze+bart|#3a5a7a #33343f||dienst-schmuggel geldgeil
+Kurier/Drogenkurier/Fahrradkurier|mensch.helm|#ff8a2b #22242e #d9a27a #3a3f55||schnell dienst-dealer
+Läufer/Straßendealer/Straßenticker|mensch.kapuze+kette|#3f8f4f #22242e #b87a52 #111||schnell kifft dienst-dealer
+Grower/Hanfbauer/Homegrower|mensch.cowboy+schuerze+bart|#3f8f4f #5a4a3a #e9b489 #8a6a3a||kifft dienst-grow
+Clanchef/Kiezkönig/Boss/Unterweltboss/Consigliere|mensch.krawatte+sonne+kette+schnauz|#8a1a2a #22242e #d9a27a #111|52x100|dienst-boss geldgeil geld
+Buchmacher/Wettanbieter|mensch.kappe+brille|#2a7a4a #33343f #e9b489 #2a7a4a||dienst-wetten
+Croupier/Kartengeber/Dealer Casino|mensch.krawatte+weste|#f4f4f4 #22242e||dienst-casino
+Hütchenspieler/Trickbetrüger|mensch.cowboy+schnauz|#e2705a #33343f #d9a27a #333||dienst-huetchen geldgeil
+Zocker/Pokerspieler/Spielsüchtiger|mensch.muetze+sonne|#4a4a8a #33343f||geldgeil
+Taschendieb/Langfinger|mensch.kapuze+muetze|#5a5a6a #22242e||klaut schnell
+Tresorknacker/Panzerknacker|mensch.ninja+muetze|#33343f #22242e||klaut dienst-knacker
+Schlüsseldienst/Schlosser|mensch.kappe|#e2a02a #33415c||dienst-knacker
+Dokumentenfälscher/Fälscher/Passfälscher|mensch.brille+kittel|#c8c0a8 #33343f||dienst-papiere
+Spitzel/Informant/V Mann/Snitch|mensch.cowboy+sonne|#8a7a5a #33343f #e9b489 #5a4a3a||dienst-info geldgeil
+Fluchtfahrer/Fluchtwagenfahrer|mensch.sonne+kappe|#22242e #33415c #d9a27a #c22||dienst-fahrer
+Taxifahrer/Uberfahrer/Chauffeur|mensch.kappe+schnauz|#ffd23f #33343f #d9a27a #22242e||dienst-fahrer
+Autoschieber/Tuner/Schrauber|mensch.kappe|#3a5ab8 #22242e #d9a27a #e2372e||dienst-werkstatt
+Barbier/Barber/Friseur/Frisör|mensch.schnauz+schuerze|#22242e #33343f #d9a27a #111||dienst-barber
+Tätowierer/Tätowiererin/Inker|mensch.iro+bart|#22242e #33343f #e9b489 #4ad8c8||dienst-tattoo
+Masseur/Masseurin/Physiotherapeut|mensch.kittel|#dff4f0 #5aa8a0||dienst-massage heilt
+Strafverteidiger/Rechtsanwalt/Winkeladvokat/Staranwalt|mensch.krawatte+brille|#22304a #22304a #f0c8a8 #8a8a92||dienst-anwalt geldgeil
+Milieuarzt/Hinterhofarzt/Straßenarzt|mensch.kittel+sonne+bart|#eef #33343f||dienst-arzt heilt
+Apotheker/Apothekerin|mensch.kittel+brille|#fff #3aa655||dienst-apotheke heilt
+Dopingdealer/Pillendreher|mensch.iro+brille|#8a5ad0 #33343f||dienst-apotheke geldgeil
+Tatortreiniger/Cleaner/Spurenbeseitiger|mensch.helm|#eef0f4 #eef0f4 #e9b489 #eef0f4||dienst-putzen
+Putzkraft/Putzfrau/Putzmann/Reinigungskraft|mensch.schuerze+lang|#5ab8d8 #33415c||dienst-putzen
+Wahrsagerin/Wahrsager/Hellseherin|mensch.robe+lang+kette|#5a2a8a #333 #d9a27a #22202e||magisch dienst-orakel
+Pizzabote/Lieferant/Lieferbote|mensch.kappe|#e2372e #22242e #e9b489 #e2372e||schnell dienst-essen
+Kioskbesitzer/Spätibesitzer/Verkäufer/Kassierer|mensch.schnauz+weste|#4a5a9a #33343f #d9a27a #111||dienst-spaeti
+Dönermann/Imbissbesitzer|mensch.schuerze+schnauz|#e2372e #33343f #d9a27a #111||kocht dienst-essen
+Shishamann/Shishameister|mensch.bart+kette|#22242e #33343f #d9a27a #111||dienst-shisha kifft
+Boxtrainer/Kampftrainer/Fitnesstrainer|mensch.kappe|#e2372e #22242e #b87a52 #22242e|50x98|waffe dienst-training
+Auftragskiller/Hitman/Killer|mensch.sonne+krawatte+glatze+boese|#15151f #15151f #f0c8a8|46x100|schuss waffe
+Scharfschütze/Heckenschütze|mensch.muetze+boese|#3a4a3a #3a4a3a #e9b489 #3a4a3a||schuss
+Drogenfahnder/Rauschgiftfahnder/Undercovercop|mensch.kapuze+bart+sonne|#4a4a5a #33415c||polizei schuss
+Streifenpolizist/Verkehrspolizist/Wachtmeister|mensch.kappe+stern+schnauz|#2a4a8a #1f2f5a #e9b489 #1f2f5a||polizei
+Zollbeamter/Zöllner/Zoll|mensch.kappe+krawatte|#2a5a4a #1f3f34 #e9b489 #1f3f34||polizei
+Ordnungsamt/Politesse|mensch.kappe|#5a6a7a #33415c #e9b489 #33415c||polizei nervt
+Bewährungshelfer/Sozialarbeiter/Streetworker|mensch.brille+bart|#8aa85a #33415c #e9b489 #8a5a2a||liebe dienst-reden
+Knacki/Häftling/Ex Knacki/Sträfling|mensch.glatze+boese|#ff8a2b #ff8a2b #e9b489|50x98|waffe
+Junkie/Drogensüchtiger/Crackhead|mensch.muetze+bart|#6a5a4a #4a4a42 #d8c8a8 #4a4a42||geldgeil langsam
+Partycrasher/Raver/Technofan|mensch.sonne+iro|#7dff3a #22242e #e9b489 #ff5aa8||tanz
+Rapproduzent/Beatmaker/Musikproduzent|mensch.kappe+kette|#5a3a8a #22242e #b87a52 #22242e||musik dienst-studio
+Manager/Clubbesitzer/Veranstalter|mensch.krawatte+kette+sonne|#5a2a5a #22242e||geldgeil dienst-club
+Gang Mitglied/Ganggangster/Block Junge/Straßengangster|mensch.kapuze+kappe+boese|#22242e #33415c #d9a27a #e2372e|46x98|waffe
+Clanmitglied/Clanmember|mensch.bart+kette+boese|#33343f #22242e #d9a27a #111|50x100|waffe
+Endboss/Endgegner/Oberboss|mensch.glatze+sonne+kette+boese|#8a1a2a #22242e #c88a5a|88x150|waffe stark schwer
+Bankräuber/Räuberbande|mensch.ninja+boese|#33343f #33415c||schuss klaut
+Bluthund/Wachhund|tier.schlapp+zahn+lang|#4a4048 #a98a6a|86x62|tier fleischfresser waffe -mensch
+Drogenspürhund/Spürhund/K9|tier.spitz+buschig|#8a5a2b #22202e|84x64|tier polizei fleischfresser schnell -mensch
+; ---- MILIEU: LÄDEN ----
+#haus.laden:LADEN|#5a4a6a #e2a02a|260x200|haus fest schwer
+Shishabar/Shisha Lounge|haus.laden:SHISHA|#4a2a5a #d84a8a||dienst-shisha rauch
+Barbershop/Friseursalon/Herrenfriseur|haus.laden:BARBER|#e8e8f0 #c8243a||dienst-barber
+Tattoostudio/Tattooladen/Tätowierstudio|haus.laden:TATTOO|#33343f #2ab8a8||dienst-tattoo
+Pfandhaus/Pfandleihe/Leihhaus/An und Verkauf|haus.laden:PFANDHAUS|#8a6a3a #ffd23f||dienst-hehler geld
+Wettbüro/Sportwetten|haus.laden:WETTEN|#2a6a4a #ffd23f||dienst-wetten geld
+Waffenladen/Waffengeschäft|haus.laden:WAFFEN|#5a5a4a #8a2a2a||dienst-waffen
+Growshop/Growladen|haus.laden:GROW|#3a7a4a #9be07a||dienst-grow
+Laufhaus/Puff/Bordell/Freudenhaus/Eros Center/Rotlichtviertel|haus.laden:♥ LAUFHAUS ♥|#8a1a3a #ff4f8b|280x220|dienst-rotlicht licht
+Rotlichtbar/Nachtclub/Tabledance Bar|haus.laden:NACHTBAR|#5a1a3a #ff4f8b||dienst-rotlicht musik licht
+Massagesalon/Wellnesssalon|haus.laden:MASSAGE|#7ab8a8 #ff9ac0||dienst-massage
+Waschsalon/Reinigung|haus.laden:WASCHEN|#8ac8e8 #3a78e8||dienst-waesche
+Autowerkstatt/Werkstatt/Tuningwerkstatt|haus.laden:TUNING|#6a7080 #ff8a2b||dienst-werkstatt
+Autovermietung/Autohaus|haus.laden:AUTOS|#c8d0e0 #e2372e||dienst-fahrer
+Apotheke|haus.laden:APOTHEKE|#fff #3aa655||dienst-apotheke
+Kanzlei/Anwaltskanzlei|haus.laden:KANZLEI|#c8b88a #22304a||dienst-anwalt
+Boxclub/Kampfsportschule/Fitnessstudio/Gym|haus.laden:BOXCLUB|#a03a2a #22242e||dienst-training
+Musikstudio/Rapstudio/Aufnahmestudio|haus.laden:STUDIO|#3a2a5a #8affd8||dienst-studio musik
+Nagelstudio/Solarium/Sonnenstudio|haus.laden:BEAUTY|#ffb0d8 #a03ae8||dienst-barber licht
+Trap House/Drogenküche/Bunker|haus.laden:TRAP|#4a4038 #5fd35f||dienst-dealer weed
+Hinterzimmer/Pokerrunde/Illegales Casino|haus.laden:PRIVAT|#3a2a2a #5a1a1a||dienst-casino
+Lagerhalle/Umschlagplatz/Schmugglerlager|haus.laden:LAGER|#6a6a72 #4a5a6a|300x210|dienst-schmuggel
+Penthouse/Loft|haus.hoch|#33343f|170x360|geld cool
+; ---- MILIEU: RAUCHKRAM ----
+#knolle|#6fbf4a|44x52|weed brennbar pflanze rauch
+White Widow|knolle|#c8e8c0
+Northern Lights|knolle|#5ab0a0
+Gorilla Glue|knolle|#8ab85a
+Blueberry/Blaubeer Kush|knolle|#5a6ad8
+Cheese/Käse Weed|knolle|#d8c85a
+Super Skunk|knolle|#7ad83a
+Durban Poison|knolle|#4a9a3a
+Cali Weed/Cali/Calitüte|tuete.blatt|#b06aff #fff|46x56|weed cool
+Moonrock/Moonrocks/Mondgestein|knolle|#a8c86a||weed weltraum
+Kief/Pollen/Blütenstaub|haufen|#c8d85a|46x26
+Haschkugel/Tempelkugel|rund|#4a3020|34x34
+Piece/Zehner/Gramm Hasch|kasten.flach|#6a4a2a|30x22
+Bubatz/Pre Roll/Fertigjoint|joint.blatt|#f4ecc8|56x20
+Dreiblattjoint/Tulpe Joint/Kreuzjoint|joint.blatt|#fff|72x28
+Spliffdose/Jointhülle|flasche.dose:PREROLL|#5fae5a|26x60
+Dab Rig/Dabbong|bong|#8ae8ff #ff8a2a|46x70|weed rauch wasser zerbrechlich -brennbar -pflanze
+Bubbler/Glaspfeife|joint.pfeife|#5ab8ff|50x34|weed rauch zerbrechlich -brennbar -pflanze
+E Zigarette/Vape Pen/Einwegvape|kasten.taste|#ff5aa8 #8ff|22x54|rauch technik -weed -brennbar -pflanze
+Jetflamme/Gasbrenner|stiel.lampe|#ffcf3a #ff7a1a|20x40|heiss metall -weed -rauch -brennbar -pflanze
+Feinwaage/Waage/Digitalwaage|kasten.flach+taste|#99a3b8 #5ff|52x34|technik metall -weed -rauch -brennbar -pflanze
+Drehtablett/Rolling Tray/Bautablett|kasten.flach+blatt|#8a5a2b|66x34|-weed -rauch -pflanze
+Erntemesser/Trimmmesser|stiel.messer|#dfe6f2 #3aa655|20x54|waffe metall -weed -rauch -pflanze -brennbar
+Cannabutter/Haschbutter|kasten.flach+blatt|#d8e07a|52x34|weed essbar -rauch -pflanze
+Weedschokolade/Haschschokolade|kasten.knoepfe|#5a3018|48x54|weed essbar suess -rauch -pflanze
+Weedpizza/Haschpizza|teller.pizza|#ffc83a #3fae4a|76x72|weed essbar -rauch -pflanze
+Weedlolli/Hanflolli|bonbon.lolli|#5fd35f|30x60|weed essbar suess -rauch -pflanze
+Weedeis/Haschisch Eis|bonbon.baer|#9be07a|44x56|weed essbar kalt -rauch -pflanze
+Snus Dose|rund.kern|#dfe6ee|34x34|schub -weed -rauch -brennbar -pflanze
+Speed/Pep/Amphetamin|haufen|#fff4c8|40x24|schub -weed -rauch -brennbar -pflanze
+Keta/Ketamin|flasche:K|#e8f4ff|24x44|trip schlaf -weed -rauch -brennbar -pflanze
+Crystal/Meth/Crystal Meth|stein.edel|#a8e8ff|34x30|schub gift -weed -rauch -brennbar -pflanze
+Tilidin/Tillis/Tilis|flasche:TILI|#c87a3a|26x48|schub stark trinkbar -weed -rauch -brennbar -pflanze
+Hustenstiller|flasche:SAFT|#7a3ab8|28x54|rausch trinkbar -weed -rauch -brennbar -pflanze
+Schmerztabletten/Schmerzmittel|pille|#fff #e2372e|36x24|heilt essbar -weed -rauch -brennbar -pflanze
+; ---- MILIEU: KRAM UND WAFFEN ----
+#pistole|#4a4f63 #2a2d3a|54x38|waffe metall schuss
+Sturmknarre/Kalaschnikow/Kalaschi/AK|pistole.lang+zoom|#4a4a52 #8a5a2b|108x48|salve
+Goldene Kalaschnikow/Goldene AK|pistole.lang+zoom|#ffd23f #8a5a2b|108x48|salve geld
+Abgesägte/Abgesägte Schrotflinte/Stummelflinte|pistole.lang|#5a4a4a #6a4422|74x38
+Schalldämpferpistole/Schallgedämpfte Pistole|pistole.lang|#22242e #15151f|78x34
+Schreckschusspistole/Schreckschuss|pistole|#8a90a0 #22242e|52x36
+Paintballgewehr/Paintball|pistole.wasser|#3a78e8 #22242e #ff5aa8|84x48|liebe -waffe
+Totschläger/Teleskopknüppel|stiel|#33343f #15151f|18x72|-schuss
+Klappmesser/Springmesser/Butterflymesser|stiel.messer|#dfe6f2 #c8243a|20x50|-schuss
+Fahrradkette|platte.seil|#8a90a0|90x24|-schuss
+Glasflasche/Zerbrochene Flasche|flasche|#5a9a5a|28x66|zerbrechlich wurf -schuss -metall
+Klappstuhl|moebel.hocker|#c8d0e0 #889|50x64|sitz -schuss
+Eisenstange/Rohr Stange/Metallrohr|stiel|#99a3b8 #778|16x92|-schuss
+Boxsack/Sandsack/Trainingspuppe/Dummy|flasche.fass:BOX|#c8243a|50x110|training schwer -schuss -metall -waffe
+Vollmaske|kleid.sturm|#22242e|46x50|kleidung tarnung -schuss -metall -waffe
+Falscher Pass/Gefälschter Ausweis/Reisepass|papier.buch:PASS|#5a2a3a #ffd23f|40x54|tarnung -schuss -metall -waffe
+Schwarzgeld/Schwarzgeldkoffer|kasten.koffer|#22242e|86x66|geld -schuss -metall -waffe
+Schutzgeld/Bestechungsgeld/Schmiergeld|papier.brief|#e8dcb8 #5ac86a|58x40|geld -schuss -metall -waffe
+Fake Uhr/Falsche Rolex|uhr.arm|#ffd23f #e8c040|34x54|kleidung cool -schuss -metall -waffe
+Wegwerfhandy/Prepaidhandy|handy.alt|#33343f #8ad8a8|28x56|dienst-handy technik -schuss -metall -waffe
+Hanteln/Hantel/Langhantel|stiel.kopf|#667 #99a|70x40|waffe schwer -schuss
+Absperrband/Polizeiabsperrung|platte.zaun|#ffd23f #22242e|170x60|-schuss -metall -waffe
+Blaulicht/Sirene|stiel.lampe|#3a78e8 #22242e|40x40|licht laut -schuss -metall -waffe

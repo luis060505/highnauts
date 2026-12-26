@@ -1,5 +1,6 @@
 ; name/synonym|k=Größe b=Breite h=Höhe c=Farbe|+tag -tag|st=status hp=faktor
-gross/fett/dick/huge|k=1.6
+gross/groesst/huge/stattlich|k=1.6
+fett/dick/mollig/fettleibig/moppelig/rund|k=1.12 b=1.55||hp=1.5
 riesig/riesengross/gigantisch/gewaltig/mega/enorm/kolossal/xxl|k=2.4|+schwer|hp=2
 klein/kleiner|k=.65|-schwer
 winzig/mini/mikro/klitzeklein|k=.4|-schwer
@@ -27,10 +28,10 @@ bunt/regenbogenfarben|c=bunt
 neon/neonfarben/neongruen|c=#7dff3a|+licht
 beige|c=#e8d4b0
 durchsichtig/unsichtbar/glaesern|c=#dff0ff|+tarnung +zerbrechlich
-bekifft/high/stoned/breit gekifft/zugekifft/benebelt/drauf/dicht||+kifft|st=high
-besoffen/betrunken/voll/blau gesoffen/besoffn|||st=voll
-verkatert||+nervt|st=voll
-nuechtern|||
+bekifft/high/stoned/breit gekifft/zugekifft/benebelt/drauf/dicht/zugedroehnt/verstrahlt drauf/kiffend/rauchend/verkifft||+kifft|st=high
+besoffen/betrunken/voll/blau gesoffen/besoffn/angetrunken/beschwipst/saufend/hacke/rotzevoll||+saeuft|st=voll
+verkatert||+nervt +langsam|o=zkrank st=voll
+nuechtern/clean||-kifft -saeuft|
 trippig/psychedelisch/trippend|c=bunt|+trip|st=trip
 brennend/feurig/flammend/lodernd||+heiss +licht|st=brennt
 gluehend/heiss|c=#ff6a2a|+heiss
@@ -45,51 +46,85 @@ giftig/toxisch/vergiftet|c=#8ad83a|+gift
 fliegend/gefluegelt||+fliegt -schwer
 schwebend||+schwebt -schwer
 schwimmend||+schwimmt
-schnell/turbo/rasend/flink||+schnell
+schnell/turbo/rasend/flink/rennend/hektisch/nervoes||+schnell -langsam|
 langsam/lahm/traege||+langsam -schnell
-boese/wuetend/aggressiv/wild/sauer/tollwuetig/aggro||+feind -liebe
-lieb/nett/freundlich/zahm/friedlich/brav/suess drauf||-feind +treu
+boese/wuetend/aggressiv/wild/sauer/tollwuetig/aggro/gefaehrlich/gemein/fies/brutal/hasserfuellt||+feind -liebe -treu|mensch=boese tier=zahn
+lieb/nett/freundlich/zahm/friedlich/brav/suess drauf/treu/loyal/harmlos||-feind +treu|
 verliebt/liebevoll/romantisch||+liebe -feind|st=liebe
 muede/schlafend/schlaefrig/verpennt|||st=schlaf
 tanzend/feiernd||+tanz|st=tanz
 magisch/verzaubert/verhext/zauberhaft|c=#b88aff|+magisch
 heilig/gesegnet|c=#fff3b0|+vampirschutz +heilt +licht
 verflucht/daemonisch/teuflisch|c=#6a1a2a|+gruselig +feind
-tot/leblos||-lebt -feind
-untot/zombiehaft/zombifiziert|c=#8ab87a|+infiziert +feind +lebt +langsam
+tot/leblos||-lebt -feind|o=zkrank
+untot/zombiehaft/zombifiziert|c=#8ab87a mensch=zombie+arme|+infiziert +feind +lebt +langsam
 lebendig/lebend/beseelt/sprechend||+lebt +tier
 unsterblich/unbesiegbar/unzerstoerbar|||hp=50
-stark/muskuloes/kraeftig/maechtig||+stark|hp=3
-schwach/kaputt/morsch/alt/schrottig||-schwer|hp=.4
-jung/neu/frisch|||
+stark/muskuloes/kraeftig/maechtig/durchtrainiert/gepumpt|b=1.3|+stark|hp=3
+schwach/kaputt/morsch/schrottig/zerbeult||-schwer|hp=.4 o=zriss
+alt/uralt/steinalt/betagt||+langsam|hp=.6 haar=#e8ecf4
+rostig/verrostet|||hp=.6 o=zrost
+jung/neu/frisch/nagelneu/sauber/gepflegt/poliert||-stinkt|o=zglanz
 schwer/massiv||+schwer
 leicht||-schwer
-metallisch/stahlhart/eisern/gepanzert|c=#99a5b8|+metall +schutz|hp=4
-hoelzern/aus holz|c=#b07a42|+brennbar -metall
+metallisch/stahlhart/eisern/gepanzert/kugelsicher/hart|c=#99a5b8|+metall +schutz|hp=4
+hoelzern/aus holz|c=#b07a42|+brennbar -metall|o=zholz
 steinern/versteinert|c=#8a90a0|+schwer -brennbar|hp=3
-flauschig/fluffig/pelzig/kuschelig||+liebe
+flauschig/fluffig/pelzig/kuschelig/weich||+liebe +feder|tier=wolle
 stachelig/spitz/scharfkantig||+stachel
 scharf||+scharf
 schleimig/klebrig/glitschig|c=#9ae85a|+kleb
-stinkend/stinkig/eklig/dreckig/schmutzig/versifft||+stinkt
-essbar/lecker/koestlich/saftig/knusprig||+essbar
+stinkend/stinkig/eklig/dreckig/schmutzig/versifft/verdreckt/siffig/haesslich||+stinkt|o=zdreck
+essbar/lecker/koestlich/saftig/knusprig/salzig/bitter/schmackhaft||+essbar|
 trinkbar/fluessig||+trinkbar
 suess/zuckersuess||+suess
 betrunken machend/alkoholisch||+alkohol
 hanfig/gruen gerollt/weedig||+weed
 rauchbar||+rauch
-teuer/reich/luxurioes/edel/protzig/teur||+geld
-cool/krass/geil/nice/stylisch/fresh||+cool
-nackt/fkk||+nervt
+teuer/reich/luxurioes/edel/protzig/teur/schoen/huebsch||+geld|o=zglanz mensch=kette
+cool/best/beste/krass/geil/nice/stylisch/fresh/laessig/attraktiv/sexy/heiss begehrt||+cool|mensch=sonne+kette tier=maske
+nackt/fkk/nackig||+nervt|mensch=nackt
 springend/huepfend/federnd||+feder
-musikalisch/laut/singend||+musik
+musikalisch/laut/singend/rappend||+musik|
 leuchtend/strahlend/hell/glaenzend||+licht
 dunkel/finster/duester/dunkl|c=#2a2440|+gruselig
 gruselig/unheimlich/creepy/horror||+gruselig
 magnetisch||+magnet
-bewaffnet/schwer bewaffnet||+waffe +schuss
+bewaffnet/schwer bewaffnet/kriegerisch||+waffe +schuss +bewaffnet|
 reitbar||+reitbar
 klauend/diebisch||+klaut
 hungrig/ausgehungert||+hungrig
 galaktisch/kosmisch/ausserirdisch/intergalaktisch|c=#4a3a9a|+weltraum +fliegt
 geruehrt/verrueckt/crazy/irre/random/wild geworden|c=bunt|+trip
+gluecklich/froh/happy/gut gelaunt||+tanz -feind|
+traurig/depressiv/deprimiert/einsam||+langsam|mensch=boese
+arm/pleite/verarmt/billig||-geld +geldgeil|o=zdreck
+gestreift|||o=zstreif
+gepunktet/gefleckt|||o=zpunkt
+trocken/vertrocknet||-wasser +brennbar|
+feige/aengstlich/paranoid/schreckhaft/scheu||-feind -waffe|st=angst
+mutig/tapfer/heldenhaft||+waffe|hp=1.5
+durchgeknallt/bescheuert/wahnsinnig|c=bunt|+trip +schnell|
+illegal/kriminell/verboten/zwielichtig||+klaut +geldgeil|mensch=muetze
+berufskriminell/vorbestraft||+waffe|mensch=glatze+boese
+leise/still||-musik -laut|
+fest/stabil||+fest|hp=2
+durstig||+saeuft|
+beruehmt/prominent/legendaer||+geld +cool|o=zglanz mensch=sonne
+taetowiert/zutaetowiert|||o=zpunkt
+baertig/unrasiert/langbaertig|||mensch=bart
+glatzkoepfig/kahl/haarlos|||mensch=glatze
+langhaarig|||mensch=lang
+blond|||haar=#ffe08a
+rothaarig|||haar=#d8502a
+schwarzhaarig/dunkelhaarig|||haar=#17131f
+brillentragend|||mensch=brille
+verletzt/blutig/verwundet|||hp=.4 o=zriss
+gesund/fit||-gift|hp=1.6
+krank/verseucht/ansteckend||+gift +langsam|o=zkrank
+laufend/spazierend/unterwegs||+unruhig|
+kriechend||+langsam|h=.7
+maskiert/vermummt||+tarnung|mensch=ninja
+gross und stark||+stark|k=1.4 hp=3
+professionell/erfahren||+waffe|hp=1.8
+korrupt/bestechlich||+geldgeil -polizei|

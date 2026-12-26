@@ -2,7 +2,7 @@
 /* Spielfiguren: komplett aus Formen, laufend animiert und frei anpassbar. Raster 100x100, Füße bei y=100. */
 const LOOK={
  frisur:{mittel:'Mittelkurz',kurz:'Kurz',scheitel:'Scheitel',locken:'Locken',lang:'Lang',zopf:'Dutt',afro:'Afro',iro:'Iro',buzz:'Buzzcut',glatze:'Glatze'},
- bart:{nix:'Ohne',schnurr:'Schnurrbart',stoppel:'Stoppeln',voll:'Vollbart',ziegen:'Kinnbart',lang:'Zauselbart'},
+ bart:{nix:'Ohne',baby:'Babyface',schnurr:'Schnurrbart',stoppel:'Stoppeln',voll:'Vollbart',ziegen:'Kinnbart',lang:'Zauselbart'},
  oben:{hemd:'Offenes Hemd',shirt:'Shirt',hanf:'Hanfshirt',hoodie:'Hoodie',puffer:'Pufferjacke',trainer:'Trainingsjacke',leder:'Lederjacke',anzug:'Sakko',hawaii:'Hawaiihemd',weste:'Weste',frei:'Oberkörperfrei'},
  hose:{jeans:'Jeans',jogger:'Jogger',anzug:'Stoffhose',cargo:'Cargo',shorts:'Shorts',boxer:'Boxershorts'},
  kopf:{nix:'Ohne',kappe:'Kappe',beanie:'Beanie',kapuze:'Kapuze',sturm:'Sturmhaube',bucket:'Fischerhut',stirnband:'Stirnband',cowboy:'Cowboyhut',krone:'Krone',zauber:'Zauberhut'},
@@ -13,16 +13,16 @@ const LOOKFARBEN={haut:['#f6d2b4','#e9b489','#e0a880','#dba27a','#c68a5e','#a56a
  haar:['#17131f','#3a2417','#6a4022','#a0662e','#e0b458','#f4ecd8','#c8442a','#ff6ab0','#4a8aff','#4fd06a']};
 
 function figur(k,a,z={}){
-  const{lauf=0,phase=0,luft=0,hand=0,blink=0,sitzt=0,high=0}=z,H=a.haut,HD=dunkler(H,26),O=a.obenfarbe,OD=dunkler(O,26),F=a.haar;
+  const{lauf=0,phase=0,luft=0,hand=0,blink=0,sitzt=0,high=0,pose=null}=z,H=a.haut,HD=dunkler(H,26),O=a.obenfarbe,OD=dunkler(O,26),F=a.haar;
   const sw=lauf?Math.sin(phase)*11:0,wipp=lauf?-Math.abs(Math.cos(phase))*2.2:Math.sin(performance.now()/520)*.7;
   for(const rand of[true,false]){const s=new Stift(k,100,100,rand);s.lw=2.6;
     const bein=(x,d,v)=>{const kn=sitzt?[x,73,x+14,78,x+14,90]:luft?[x,73,x+d*.4,84,x-5+d*.3,93]:[x,73,x+d*.5,85,x+d,95],n=kn.length;
       const kurz=a.hose==='shorts'||a.hose==='boxer';s.l(kn,kurz?H:a.hosenfarbe,a.hose==='cargo'?13:11);if(kurz)s.l([kn[0],kn[1],(kn[0]+kn[2])/2,(kn[1]+kn[3])/2],a.hosenfarbe,14);
       if(a.hose==='jogger')s.L([kn[0]+3,kn[1],kn[2]+3,kn[3]],'#ffffffcc',2);
       s.e(kn[n-2]+3,kn[n-1]+2,8,4.6,a.schuhe)};
-    const arm=(x,d,vorn)=>{const p=vorn&&hand?[x,55,x+11,63,x+24,60]:luft?[x,55,x+(vorn?12:-12),48]:[x,55,x+(vorn?4:-4)+d*.4,64,x+d*.8+(vorn?3:-3),72],n=p.length;
+    const arm=(x,d,vorn)=>{const fest=pose&&(vorn?pose.arm:pose.hinten),p=fest?[x,55,...fest]:vorn&&hand?[x,55,x+11,63,x+24,60]:luft?[x,55,x+(vorn?12:-12),48]:[x,55,x+(vorn?4:-4)+d*.4,64,x+d*.8+(vorn?3:-3),72],n=p.length;
       if(a.oben==='frei'||a.oben==='weste')s.l(p,H,8);else{s.l(p,vorn?O:OD,a.oben==='puffer'?12:9);if(a.oben==='trainer')s.L(p,'#ffffffcc',2)}
-      s.o(p[n-2]+(vorn&&hand?3:0),p[n-1]+(luft?-2:2),5,H)};
+      s.o(p[n-2]+(fest?1:0),p[n-1]+(fest?0:luft?-2:2),fest?5.6:5,H)};
     k.save();k.translate(0,wipp*.6);
     if(a.extra==='umhang')s.g([38,50,62,50,56-sw*.4,94,18-sw*.6,92],'#c8243a',0);
     if(a.extra==='fluegel'){s.g([42,54,10,34,4,58,26,72],'#fff',1);s.g([44,56,20,42,14,66,34,74],'#e8ecff',1)}
@@ -44,7 +44,7 @@ function figur(k,a,z={}){
     if(a.frisur==='afro'&&a.kopf==='nix')s.o(50,22,29,F);
     if(a.kopf==='kapuze')s.o(50,29,26,OD);
     s.o(50,30,20.5,a.kopf==='sturm'?a.kopffarbe:H);
-    if(a.kopf==='sturm')s.R(37,23,32,11,5,H);else{s.o(31,33,4,H)}
+    if(a.kopf==='sturm')s.R(37,23,32,11,5,H);else{s.o(31,33,4,H);if(a.bart==='baby'){s.E(50,38,19,12.5,H);s.E(41,37.5,4.6,2.9,'#ff7f7f66');s.E(67,37.5,3.6,2.9,'#ff7f7f66')}}
     /* Gesicht, blickt leicht nach rechts */
     const ay=29,roh=high?'#ffc0c0':'#fff';
     for(const x of[47,61]){if(blink)s.L([x-3,ay,x+3,ay],TINTE,2);else{s.o(x,ay,4.6,roh);s.O(x+1.3,ay+(high?1:0),2.4,TINTE);if(high)s.G([x-5,ay-5,x+5,ay-5,x+5,ay-.6,x-5,ay-.6],HD)}}
@@ -55,7 +55,7 @@ function figur(k,a,z={}){
       if(a.bart==='ziegen')s.G([50,45,59,45,55,53],F,1);
       s.E(57,35.5,2.6,1.8,HD);
       if(a.bart==='schnurr')s.G([46,39.5,55,36.8,64,39.5,60,41.5,55,39.6,50,41.5],F);
-      s.B(55,38.5,6,.35,2.5,a.bart==='voll'?'#fff':TINTE,2);if(a.extra==='zahn')s.O(57,44,1.8,'#ffd23f')}
+      if(pose&&pose.mund)s.E(59,42,3,2.6,TINTE);else s.B(55,38.5,6,.35,2.5,a.bart==='voll'?'#fff':TINTE,2);if(a.extra==='zahn')s.O(57,44,1.8,'#ffd23f')}
     if(a.extra==='joint')s.l([59,43,70,41],'#fff8e6',3.4),s.O(71,41,2,'#ff7a1a');
     if(a.brille==='sonne'){s.r(41,24.5,12,9,3,'#15131c');s.r(55,24.5,12,9,3,'#15131c');s.L([31,28,41,27],TINTE,2.2);s.L([44,27,47,31],'#ffffffaa',1.6);s.L([58,27,61,31],'#ffffffaa',1.6)}
     if(a.brille==='lese'){s.B(47,29,6.4,0,7,TINTE,2);s.B(61,29,6.4,0,7,TINTE,2)}

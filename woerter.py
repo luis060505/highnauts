@@ -5,11 +5,14 @@ from pathlib import Path
 DATEN = Path(__file__).parent / 'daten'
 UMLAUT = str.maketrans({'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss', 'é': 'e', 'è': 'e', 'ê': 'e', 'ñ': 'n'})
 FUELL = {'ein', 'eine', 'einen', 'einem', 'einer', 'eines', 'der', 'die', 'das', 'den', 'dem', 'des', 'n', 'nen', 'ne',
-         'mein', 'meine', 'dein', 'deine', 'bitte', 'sehr', 'ganz', 'richtig', 'mal', 'noch', 'so', 'voll geil'}
+         'mein', 'meine', 'dein', 'deine', 'bitte', 'sehr', 'ganz', 'richtig', 'mal', 'noch', 'so', 'super', 'extrem', 'ultra', 'echt', 'total', 'ziemlich', 'bisschen', 'etwas', 'besonders', 'wirklich', 'sau', 'uebel', 'ur', 'verdammt', 'ist', 'sind'}
+# Verstärker und Farbtöne, die direkt am Adjektiv kleben: stockbesoffen, dunkelrot, blitzschnell.
+VORSILBEN = ('dunkel', 'hell', 'knall', 'neon', 'super', 'mega', 'ultra', 'stock', 'tief', 'feuer', 'gras', 'schnee', 'pech', 'stink', 'sau', 'rotz', 'blitz', 'dauer', 'halb', 'voll', 'hoch',
+             'schwer', 'extra', 'ober', 'himmel', 'blut', 'zitronen', 'brand', 'eis', 'stein', 'total', 'ur', 'hyper', 'leicht', 'schwerst')
 ZAHLEN = {'zwei': 2, 'drei': 3, 'vier': 4, 'fuenf': 5, 'sechs': 6, 'paar': 3, 'viele': 5, 'mehrere': 3, 'zehn': 6}
 # Explizites wird im Spiel zum Gag: Es erscheint nur ein Zensurbalken.
 EXPLIZIT = {'penis', 'schwanz', 'pimmel', 'dildo', 'vibrator', 'vagina', 'muschi', 'fotze', 'titten', 'titte', 'brueste', 'busen',
-            'arsch', 'hintern', 'nippel', 'sex', 'porno', 'sperma', 'orgasmus', 'puff', 'bordell', 'stripper', 'stripperin',
+            'arsch', 'hintern', 'nippel', 'sex', 'porno', 'sperma', 'orgasmus', 'stripper', 'stripperin',
             'domina', 'nutte', 'sexpuppe', 'gangbang', 'hoden', 'eier dick', 'blowjob', 'nackte', 'nackter'}
 GESPERRT = {'hakenkreuz', 'nazi', 'hitler', 'kind', 'kinder', 'baby', 'saeugling', 'schulkind', 'teenager', 'junge', 'maedchen',
             'minderjaehrige', 'minderjaehriger', 'toddler', 'kleinkind'}
@@ -86,9 +89,21 @@ def nomen(w):
     return None
 
 def adjektiv(w):
-    for x in (w, *(w[:-len(e)] for e in ('e', 'er', 'es', 'en', 'em') if w.endswith(e) and len(w) > len(e) + 2)):
-        if x in ADJEKTIVE: return ADJEKTIVE[x]
+    for e in ('', 'e', 'er', 'es', 'en', 'em', 'r', 's', 'n', 'm', 'ere', 'erer', 'eres', 'eren', 'ste', 'ster', 'stes', 'sten', 'este', 'ester', 'esten'):
+        if w.endswith(e) and len(w) > len(e) + 2 and (a := ADJEKTIVE.get(w[:len(w) - len(e)])): return a
+    for v in VORSILBEN:
+        if w.startswith(v) and len(w) > len(v) + 2 and (a := adjektiv(w[len(v):])):
+            if v in ('dunkel', 'hell') and str(a.get('c', '')).startswith('#'): return {**a, 'c': _ton(a['c'], -45 if v == 'dunkel' else 55)}
+            return a
     return None
+
+def _ton(c, d): return '#' + ''.join(f'{max(0, min(255, int(c[i:i + 2], 16) + d)):02x}' for i in (1, 3, 5))
+
+def mit_option(form, opts):
+    """'mensch.bart:Text' + 'sonne' -> 'mensch.bart+sonne:Text' (Zeichenoptionen, siehe zeichnen.js)"""
+    kopf, _, text = form.partition(':'); f, _, alt = kopf.partition('.')
+    neu = [o for o in alt.split('+') if o] + [o for o in opts.split('+') if o]
+    return f + '.' + '+'.join(dict.fromkeys(neu)) + (':' + text if text else '')
 
 def _faerbe(d, farbe):
     c = d['c'].split()
@@ -103,6 +118,10 @@ def mit_adjektiv(d, a):
     d['tags'] = (d['tags'] | a['+']) - a['-']
     d['hp'] = d.get('hp', 1) * a.get('hp', 1)
     if 'c' in a: _faerbe(d, a['c'])
+    form = d['d'].partition(':')[0].partition('.')[0]
+    if 'o' in a: d['d'] = mit_option(d['d'], a['o'])                      # sieht man an jedem Ding
+    if form in a: d['d'] = mit_option(d['d'], a[form])                    # nur an Menschen bzw. Tieren
+    if 'haar' in a and form == 'mensch': d['c'] = ' '.join((d['c'].split() + ['#33415c', '#e9b489', '#3a2417'][len(d['c'].split()) - 1:])[:3] + [a['haar']])
     if 'st' in a: d.setdefault('st', []).append(a['st'])
 
 def mit_nomen(d, m):
@@ -122,13 +141,14 @@ def zusammensetzung(w):
     return None
 
 def _eins(text, roh):
-    tk = [t for t in tokens(text) if t not in FUELL]
+    tk = [t for t in tokens(text) if t not in FUELL or nachschlagen(norm(text))]
     if not tk: return {'fehler': 'Schreib ein Wort, z. B. „fliegender Döner“.'}
     zahl = 1
     if tk[0] in ZAHLEN: zahl = ZAHLEN[tk.pop(0)]
     elif tk[0].isdigit() and len(tk) > 1: zahl = max(1, min(6, int(tk.pop(0)[:3])))
     if not tk: return {'fehler': 'Und wovon?'}
     if any(t in GESPERRT for t in tk): return {'fehler': 'Das gibt’s bei Highnauts nicht.'}
+    while len(tk) > 1 and adjektiv(tk[-1]) and not nachschlagen(tk[-1]): tk.insert(0, tk.pop())      # "Hund rot"
     basis, rest, modi = None, [], []
     if any(t in EXPLIZIT for t in tk): basis, rest = LEXIKON['zensurbalken'], []
     else:
@@ -154,7 +174,12 @@ def verstehe(text):
     text = re.sub(r'\s+', ' ', str(text))[:80].strip()
     if (d := nachschlagen(norm(text))): return _eins(text, text)
     dinge, ign = [], []
-    for teil in re.split(r'\s+(?:und|\+|&)\s+', text, flags=re.I)[:4]:
+    if (m := re.fullmatch(r'(.+?)\s+(?:ist|sind)\s+(.+)', text, flags=re.I)): text = re.sub(r'\s+und\s+|,', ' ', m[2], flags=re.I) + ' ' + m[1]
+    offen = ''
+    for teil in re.split(r'\s+(?:und|\+|&)\s+', text, flags=re.I)[:6]:
+        w = [t for t in tokens(teil) if t not in FUELL]
+        if w and all(adjektiv(t) and not nachschlagen(t) for t in w): offen += teil + ' '; continue    # "großer und böser Hund"
+        teil, offen = offen + teil, ''
         haupt, *mit = re.split(r'\s+mit\s+', teil, maxsplit=1, flags=re.I)
         r = _eins(haupt, haupt)
         if 'dinge' not in r: return r
@@ -163,6 +188,7 @@ def verstehe(text):
                 if (m := nomen(t)):
                     for d in r['dinge']: d['tags'] |= m['tags'] & MITNEHMEN; d['name'] = teil[:40]
         dinge += r['dinge']; ign += r['ignoriert']
+    if not dinge: return {'fehler': 'Und was genau? Da fehlt noch das Ding.'}
     return {'dinge': dinge[:6], 'ignoriert': ign}
 
 def aehnlich(w):

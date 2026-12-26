@@ -61,8 +61,8 @@ Wecker|uhr.wecker|#ff5a4a|50x56|technik laut -sitz -brennbar
 Sanduhr|uhr.sand|#ffd86a|40x64|-sitz magisch
 Rolex/Armbanduhr/Uhr Armband|uhr.arm|#ffd23f #e8b82a|40x64|geld kleidung -sitz -brennbar
 Fernseher/TV/Glotze/Bildschirm/Monitor|kasten.flach+schirm+antenne|#33333f #5ab8ff|110x90|technik strom unterhaltung -sitz -brennbar
-Handy/Smartphone/iPhone/Telefon|handy|#22242e #5ab8ff|32x58|technik strom unterhaltung -sitz -brennbar
-Altes Handy/Nokia/Burner Phone|handy.alt|#3a4a8a #a8d88a|28x58|technik waffe schwer -sitz -brennbar
+Handy/Smartphone/iPhone/Telefon|handy|#22242e #5ab8ff|32x58|technik strom unterhaltung -sitz -brennbar dienst-handy
+Altes Handy/Nokia/Burner Phone|handy.alt|#3a4a8a #a8d88a|28x58|technik waffe schwer -sitz -brennbar dienst-handy
 Laptop/Notebook|laptop|#99a3b8 #5ab8ff|80x56|technik strom unterhaltung -sitz -brennbar
 Computer/PC/Gaming PC|kasten.schirm+knoepfe|#22242e #a03ae8|54x84|technik strom unterhaltung -sitz -brennbar
 Tablet/iPad|kasten.schirm|#22242e #8ad8ff|52x66|technik strom unterhaltung -sitz -brennbar
@@ -228,14 +228,14 @@ Pyramide|haus.pyramide|#e8c06a|280x200
 Iglu|haus.iglu|#e0f4ff|170x110|eis
 Zelt/Campingzelt/Tipi|haus.zelt|#ff9a3b #5a2a1a|150x110|brennbar schlafplatz -schwer
 Zirkuszelt/Zirkus/Festzelt|haus.zelt|#e2372e #ffe14d|300x220|tanz brennbar
-Späti/Kiosk/Trinkhalle/Laden/Supermarkt|haus.laden:SPÄTI|#4a5a9a #e2a02a|250x190|essbar trinkbar alkohol
-Dönerladen/Dönerbude/Imbiss|haus.laden:DÖNER|#e2705a #e2372e|250x190|essbar
-Club/Disco/Disko/Diskothek|haus.laden:CLUB|#3a2a6a #a03ae8|280x210|musik tanz alkohol
-Bar/Kneipe/Pub|haus.laden:BAR|#6a4a2a #3a7a4a|250x190|alkohol trinkbar
-Casino/Spielhalle/Spielothek|haus.laden:CASINO|#a01a3a #ffd23f|270x200|spiel geld
+Späti/Kiosk/Trinkhalle/Laden/Supermarkt|haus.laden:SPÄTI|#4a5a9a #e2a02a|250x190|essbar trinkbar alkohol dienst-spaeti
+Dönerladen/Dönerbude/Imbiss|haus.laden:DÖNER|#e2705a #e2372e|250x190|essbar dienst-essen
+Club/Disco/Disko/Diskothek|haus.laden:CLUB|#3a2a6a #a03ae8|280x210|musik tanz alkohol dienst-club
+Bar/Kneipe/Pub|haus.laden:BAR|#6a4a2a #3a7a4a|250x190|alkohol trinkbar dienst-bar
+Casino/Spielhalle/Spielothek|haus.laden:CASINO|#a01a3a #ffd23f|270x200|spiel geld dienst-casino
 Bankgebäude/Sparkasse|haus.laden:BANK|#c8d0e0 #4a6ad8|270x200|geld
-Krankenhaus/Klinik|haus.laden:KLINIK|#fff #e2475f|290x230|heilt
-Polizeiwache/Polizeirevier|haus.laden:POLIZEI|#a8b8e0 #2a4ad8|280x210|polizei
+Krankenhaus/Klinik|haus.laden:KLINIK|#fff #e2475f|290x230|heilt dienst-arzt
+Polizeiwache/Polizeirevier|haus.laden:POLIZEI|#a8b8e0 #2a4ad8|280x210|polizei dienst-polizei
 Gefängnis/Knast/JVA|kasten.gitter|#8a90a0 #4a5060|250x190|polizei metall
 Schule/Uni/Universität|haus.laden:SCHULE|#e8b88a #a85a3a|290x220|langweilig
 Fabrik|haus.laden:FABRIK|#8a8a98 #6a5a5a|290x220|technik

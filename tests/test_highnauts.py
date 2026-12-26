@@ -30,7 +30,54 @@ class Welt(unittest.TestCase):
         self.setz('Katze', 1000); m = self.setz('Maus', 1200); self.lauf(20); self.assertNotIn(m.id, self.w.dinge)
     def test_joint_macht_high(self):
         p = self.w.leute['luis']; e = self.setz('Joint', p.x); self.w.nachricht('luis', {'t': 'nimm', 'id': e.id}); self.w.zeit += 1
-        self.w.nachricht('luis', {'t': 'nutz'}); self.assertIn('high', p.st)
+        self.w.nachricht('luis', {'t': 'nutz'}); self.lauf(3); self.assertIn('high', p.st)
+    def nimm(self, wort, wer='luis'):
+        p = self.w.leute[wer]; e = self.setz(wort, p.x, p.y, wer); self.w.zeit += 1; self.w.nachricht(wer, {'t': 'nimm', 'id': e.id}); self.assertEqual(p.hand, e.id, wort); self.w.zeit += 1; return e
+    def test_schlagen_und_kombo(self):
+        p = self.w.leute['luis']; p.x, p.f = 1000, 1; g = self.setz('Boxsack', 1060); n = []
+        for _ in range(3): self.w.nachricht('luis', {'t': 'hau'}); n += [e[3] for e in self.w.ev if e[0] == 'treff']; self.lauf(.45)
+        self.assertEqual(len(n), 3); self.assertGreater(n[2], n[0]); self.assertIn(g.id, self.w.dinge)
+    def test_magazin_wird_leer_und_laedt_nach(self):
+        self.w.leute['luis'].x = 1000; e = self.nimm('Pistole')
+        for _ in range(12): self.w.nachricht('luis', {'t': 'hau'}); self.lauf(.25)
+        self.assertEqual(e.mag, 0); self.lauf(1.3); self.assertEqual(e.mag, 12)
+    def test_rolle_weicht_aus_und_duell_ist_aus(self):
+        l, j = self.w.leute['luis'], self.w.leute['jimmy']; l.schutz = j.schutz = 0; l.x, j.x, l.f = 1000, 1040, 1
+        self.w.nachricht('luis', {'t': 'hau'}); self.assertEqual(j.hp, 100); self.w.nachricht('luis', {'t': 'rolle'}); self.w.schaden(l, 50); self.assertEqual(l.hp, 100)
+        self.w.nachricht('luis', {'t': 'pvp'}); self.w.zeit += 1; self.w.nachricht('luis', {'t': 'hau'}); self.assertLess(j.hp, 100)
+    def test_wellen_kommen_und_enden(self):
+        self.w.nachricht('luis', {'t': 'welle'}); self.lauf(4.5); self.assertEqual(self.w.welle['n'], 1); self.assertTrue([e for e in self.w.dinge.values() if 'welle' in e.tags])
+        for e in list(self.w.dinge.values()): 'welle' in e.tags and self.w.schaden(e, 9999, 0, self.w.leute['luis'])
+        self.lauf(7); self.assertEqual(self.w.welle['n'], 2); self.w.nachricht('luis', {'t': 'welle'}); self.assertIsNone(self.w.welle)
+        self.assertFalse([e for e in self.w.dinge.values() if 'welle' in e.tags])
+    def test_joint_hat_vier_zuege(self):
+        e = self.nimm('Joint')
+        for _ in range(4): self.assertIn(e.id, self.w.dinge); self.w.nachricht('luis', {'t': 'nutz'}); self.lauf(3)
+        self.assertNotIn(e.id, self.w.dinge)
+    def test_dienste(self):
+        from dienste import DIENSTE
+        angeboten = {t[7:] for d in woerter.ELEMENTE for t in d['tags'] if t.startswith('dienst-')}; self.assertEqual(angeboten, set(DIENSTE))
+        for gruss, angebote in DIENSTE.values():
+            for _, _, w in angebote:
+                for x in w.split('|'):
+                    for wort in x[5:].split('+') if x.startswith(('ding:', 'crew:')) else []: self.assertIn('dinge', woerter.verstehe(wort), wort)
+        p = self.w.leute['luis']; p.geld = 5; d = self.setz('Dealer', p.x); self.w.nachricht('luis', {'t': 'dienst', 'id': d.id, 'n': 0}); self.assertEqual(p.geld, 5)
+        p.geld = 50; self.w.zeit += 1; self.w.nachricht('luis', {'t': 'dienst', 'id': d.id, 'n': 0}); self.assertEqual(p.geld, 40); self.assertEqual(self.w.dinge[p.hand].name, 'Weedtüte')
+    def test_unsinnige_nachrichten(self):
+        for m in ({'t': 'hau', 'x': 'a', 'y': 1}, {'t': 'hau', 'x': 1}, {'t': 'dienst'}, {'t': 'dienst', 'id': 1, 'n': -1}, {'t': 'hau', 'x': float('nan'), 'y': 0}, {'t': 'nutz', 'id': 'x'}):
+            try: self.w.nachricht('luis', m)
+            except (TypeError, ValueError, KeyError): pass                        # fängt app.live genauso ab
+        self.lauf(1)
+    def test_leute_laufen_und_fallen_nicht_ins_wasser(self):
+        m = [self.setz('Mann', 1500 + i * 90) for i in range(8)]; weg = 0
+        for _ in range(900):
+            vor = [e.x for e in m]; self.w.schritt(); weg += sum(abs(e.x - v) > .5 for e, v in zip(m, vor))
+        self.assertGreater(weg / 7200, .45); self.assertTrue(all(e.x < 2320 for e in m))
+    def test_adjektive(self):
+        def eins(s): return woerter.verstehe(s)['dinge'][0]
+        self.assertIn('boese', eins('großer böser Mann')['d']); self.assertEqual(eins('der Hund ist rot')['c'].split()[0], eins('roter Hund')['c'].split()[0])
+        self.assertNotEqual(eins('dunkelroter Panzer')['c'], eins('roter Panzer')['c']); self.assertGreater(eins('größter Hund')['w'], eins('Hund')['w']); self.assertIn('zrost', eins('rostiges Auto')['d'])
+        for a in 'traurig glücklich arm sexy hässlich rostig gestreift treu feige mutig illegal kugelsicher verletzt krank tätowiert bärtig kiffend stockbesoffen'.split(): self.assertTrue(woerter.adjektiv(woerter.norm(a)), a)
     def test_schwarzes_loch_schluckt(self):
         self.setz('Schwarzes Loch', 1000, 560); a = self.setz('Apfel', 1120); self.lauf(6); self.assertNotIn(a.id, self.w.dinge)
     def test_volle_welt_bleibt_schnell(self):

@@ -76,7 +76,7 @@ Luftmatratze|platte|#5ab8ff #fff|130x30|boot -schwer -metall
 Reifen/Autoreifen|rund.kern|#2a2838|54x54|feder -fahrzeug -metall -fest -schwer
 Motor|kasten.knoepfe|#889 #556|64x56|technik -fahrzeug -fest
 Benzinkanister/Benzin/Kanister/Sprit|kasten.kreuz|#e2372e|46x56|brennbar explosiv -fahrzeug -fest -schwer
-Tankstelle/Zapfsäule|haus.laden:TANKE|#e8ecf4 #e2372e|260x170|explosiv haus -fahrzeug
+Tankstelle/Zapfsäule|haus.laden:TANKE|#e8ecf4 #e2372e|260x170|explosiv haus -fahrzeug dienst-spaeti
 Ampel|flasche.dose:●●●|#22242e #5a3|30x110|licht strom -fahrzeug -fest -schwer
 ; ---- ESSEN ----
 #teller|#e8a03a|64x40|essbar

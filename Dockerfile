@@ -3,7 +3,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 DATA_DIR=/data COOKIE_SECURE=1
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt && useradd -u 10001 -m highnauts && mkdir /data && chown highnauts:highnauts /data
-COPY --chown=highnauts:highnauts app.py spiel.py woerter.py missionen.py ./
+COPY --chown=highnauts:highnauts app.py spiel.py aktionen.py dienste.py woerter.py missionen.py ./
 COPY --chown=highnauts:highnauts daten ./daten
 COPY --chown=highnauts:highnauts static ./static
 USER highnauts

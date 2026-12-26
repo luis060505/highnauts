@@ -48,13 +48,13 @@ Dünger/Blumenerde/Guano|sack:DÜNGER|#8a6a3a|60x66|duenger -weed -rauch
 Hanfseil/Seil/Tau/Strick/Lasso|platte.seil|#c9a56a|110x26|brennbar -weed -rauch
 Hanfsocke/Weedsocken|kleid.socke|#5fbf5a #fff|40x46|weed kleidung
 Kiffer/Stoner/Dauerkiffer/Kiffkopf|mensch.lang+sonne|#5fae5a #6a5a4a #e9b489 #8a5a2b|44x96|lebt mensch kifft -weed -brennbar -rauch
-Dealer/Ticker/Dilla|mensch.kapuze+kappe+kette|#22242e #3a3f55 #d9a27a #111|44x96|lebt mensch geldgeil kifft -weed -brennbar -rauch
-Budtender|mensch.schuerze+bart|#3a7a4a #333 #e9b489 #5a3a22|44x96|lebt mensch kifft heilt -weed -brennbar -rauch
+Dealer/Ticker/Dilla|mensch.kapuze+kappe+kette|#22242e #3a3f55 #d9a27a #111|44x96|lebt mensch geldgeil kifft -weed -brennbar -rauch dienst-dealer
+Budtender|mensch.schuerze+bart|#3a7a4a #333 #e9b489 #5a3a22|44x96|lebt mensch kifft heilt -weed -brennbar -rauch dienst-dealer
 Hippie|mensch.lang+bart+kette|#e88a3a #6a5ad0 #e9b489 #a9773a|46x98|lebt mensch kifft liebe -weed -brennbar -rauch
 Hanfmonster/Weedmonster/Buschmonster|monster.fell+lieb|#4fae4a|90x100|lebt weed brennbar -rauch
 Hanfdrache/Weeddrache|dino.fluegel+zacken+hoerner|#4fae4a #a8e07a|190x160|lebt weed fliegt reitbar heiss -brennbar
 Snackautomat/Fressflash Automat/Süßigkeitenautomat|kasten.schirm+knoepfe:SNACKS|#e2475f #ffe14d|80x140|essbar strom technik schwer fest -weed -rauch -brennbar
-Coffeeshop/Cannabis Club/Hanfladen/Headshop/Dispensary|haus.laden:COFFEESHOP|#4a7a5a #3fae4a|280x230|weed haus fest schwer
+Coffeeshop/Cannabis Club/Hanfladen/Headshop/Dispensary|haus.laden:COFFEESHOP|#4a7a5a #3fae4a|280x230|weed haus fest schwer dienst-dealer
 Hanfflagge/Weedflagge|papier.flagge+blatt|#fff|70x90|brennbar -rauch
 Hanfkappe/Weedcap|kleid.kappe+blatt|#222|60x38|kleidung -weed -rauch
 Pilzkopf/Space Pilz/Zauberpilz/Magic Mushroom/Psilo/Psilocybin|pflanze.pilz+gesicht|#8a5ad0|48x54|trip essbar -weed -rauch

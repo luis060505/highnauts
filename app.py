@@ -30,7 +30,7 @@ sock = Sock(app)
 SPIELER = spiel.SPIELER
 STANDARD = {
     'luis': dict(haut='#e0a880', haar='#17131f', frisur='mittel', bart='schnurr', oben='hemd', obenfarbe='#f4f0ff', hose='anzug', hosenfarbe='#22242e', schuhe='#7a3f22', kopf='nix', kopffarbe='#22242e', brille='sonne', kette='gold', extra='nix'),
-    'jimmy': dict(haut='#dba27a', haar='#6a4022', frisur='mittel', bart='voll', oben='puffer', obenfarbe='#23262f', hose='jogger', hosenfarbe='#2f3340', schuhe='#f4f6ff', kopf='nix', kopffarbe='#22242e', brille='nix', kette='silber', extra='bauchtasche')}
+    'jimmy': dict(haut='#dba27a', haar='#6a4022', frisur='mittel', bart='baby', oben='puffer', obenfarbe='#23262f', hose='jogger', hosenfarbe='#2f3340', schuhe='#f4f6ff', kopf='nix', kopffarbe='#22242e', brille='nix', kette='silber', extra='bauchtasche')}
 
 @contextmanager
 def db():
@@ -63,7 +63,13 @@ def entdeckt(name, wort):
     gemerkt.add((name, wort))
     with db() as c: c.execute('INSERT OR IGNORE INTO entdeckt VALUES(?,?)', (name, wort))
 
-welt = spiel.Welt(json.loads(meta('sandbox') or '[]'), lambda d: meta('sandbox', json.dumps(d, ensure_ascii=False)), sieg, entdeckt)
+welt = spiel.Welt(json.loads(meta('sandbox') or '[]'), lambda d: meta('sandbox', json.dumps(d, ensure_ascii=False)), sieg, entdeckt,
+                   json.loads(meta('konto') or '{}'), lambda d: meta('konto', json.dumps(d)), viertel=meta('sandbox') in (None, '', '[]'))
+if not meta('babyface'):                                          # einmalig: Jimmy trägt keinen Bart, auch nicht im schon gespeicherten Aussehen
+    with db() as c:
+        if (r := c.execute("SELECT aussehen FROM users WHERE name='jimmy'").fetchone()) and (a := json.loads(r['aussehen'])).get('bart') == 'voll':
+            c.execute("UPDATE users SET aussehen=? WHERE name='jimmy'", (json.dumps({**a, 'bart': 'baby'}),))
+    meta('babyface', '1')
 with db() as c: welt.geschafft = {r['level'] for r in c.execute('SELECT level FROM geschafft')}
 start_sperre = threading.Lock(); laeuft = False
 def starte_welt():
