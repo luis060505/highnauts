@@ -1,0 +1,95 @@
+; name/synonym|k=Größe b=Breite h=Höhe c=Farbe|+tag -tag|st=status hp=faktor
+gross/fett/dick/huge|k=1.6
+riesig/riesengross/gigantisch/gewaltig/mega/enorm/kolossal/xxl|k=2.4|+schwer|hp=2
+klein/kleiner|k=.65|-schwer
+winzig/mini/mikro/klitzeklein|k=.4|-schwer
+lang|b=1.7
+kurz|b=.65
+breit|b=1.5
+hoch/gross gewachsen|h=1.6
+flach/platt|h=.5
+duenn/schmal/schlank|b=.6
+rot|c=#e2372e
+blau|c=#3a78e8
+gruen|c=#3fae4a
+gelb|c=#ffdc3a
+orange/orangene|c=#ff8f2a
+lila/violett/purpur|c=#8a4ae0
+pink/rosa|c=#ff7ac0
+schwarz|c=#23202e
+weiss|c=#fbfaff
+grau|c=#8a90a0
+braun|c=#7a4a2a
+tuerkis/cyan|c=#2ad0c8
+silbern/silber/verchromt|c=#cfd8ea|+metall
+golden/vergoldet/gold|c=#ffcf3a|+geld +metall
+bunt/regenbogenfarben|c=bunt
+neon/neonfarben/neongruen|c=#7dff3a|+licht
+beige|c=#e8d4b0
+durchsichtig/unsichtbar/glaesern|c=#dff0ff|+tarnung +zerbrechlich
+bekifft/high/stoned/breit gekifft/zugekifft/benebelt/drauf/dicht||+kifft|st=high
+besoffen/betrunken/voll/blau gesoffen/besoffn|||st=voll
+verkatert||+nervt|st=voll
+nuechtern|||
+trippig/psychedelisch/trippend|c=bunt|+trip|st=trip
+brennend/feurig/flammend/lodernd||+heiss +licht|st=brennt
+gluehend/heiss|c=#ff6a2a|+heiss
+warm||+warm
+eisig/kalt/arktisch|c=#c8f0ff|+eis
+gefroren/eingefroren/tiefgekuehlt|c=#c8f0ff|+eis|st=eis
+nass/feucht/klatschnass||+wasser|st=nass
+elektrisch/geladen/elektro||+strom +technik
+explosiv/hochexplosiv/explodierend||+explosiv +brennbar
+nuklear/atomar/radioaktiv/verstrahlt|c=#b8f03a|+gift +licht +explosiv
+giftig/toxisch/vergiftet|c=#8ad83a|+gift
+fliegend/gefluegelt||+fliegt -schwer
+schwebend||+schwebt -schwer
+schwimmend||+schwimmt
+schnell/turbo/rasend/flink||+schnell
+langsam/lahm/traege||+langsam -schnell
+boese/wuetend/aggressiv/wild/sauer/tollwuetig/aggro||+feind -liebe
+lieb/nett/freundlich/zahm/friedlich/brav/suess drauf||-feind +treu
+verliebt/liebevoll/romantisch||+liebe -feind|st=liebe
+muede/schlafend/schlaefrig/verpennt|||st=schlaf
+tanzend/feiernd||+tanz|st=tanz
+magisch/verzaubert/verhext/zauberhaft|c=#b88aff|+magisch
+heilig/gesegnet|c=#fff3b0|+vampirschutz +heilt +licht
+verflucht/daemonisch/teuflisch|c=#6a1a2a|+gruselig +feind
+tot/leblos||-lebt -feind
+untot/zombiehaft/zombifiziert|c=#8ab87a|+infiziert +feind +lebt +langsam
+lebendig/lebend/beseelt/sprechend||+lebt +tier
+unsterblich/unbesiegbar/unzerstoerbar|||hp=50
+stark/muskuloes/kraeftig/maechtig||+stark|hp=3
+schwach/kaputt/morsch/alt/schrottig||-schwer|hp=.4
+jung/neu/frisch|||
+schwer/massiv||+schwer
+leicht||-schwer
+metallisch/stahlhart/eisern/gepanzert|c=#99a5b8|+metall +schutz|hp=4
+hoelzern/aus holz|c=#b07a42|+brennbar -metall
+steinern/versteinert|c=#8a90a0|+schwer -brennbar|hp=3
+flauschig/fluffig/pelzig/kuschelig||+liebe
+stachelig/spitz/scharfkantig||+stachel
+scharf||+scharf
+schleimig/klebrig/glitschig|c=#9ae85a|+kleb
+stinkend/stinkig/eklig/dreckig/schmutzig/versifft||+stinkt
+essbar/lecker/koestlich/saftig/knusprig||+essbar
+trinkbar/fluessig||+trinkbar
+suess/zuckersuess||+suess
+betrunken machend/alkoholisch||+alkohol
+hanfig/gruen gerollt/weedig||+weed
+rauchbar||+rauch
+teuer/reich/luxurioes/edel/protzig/teur||+geld
+cool/krass/geil/nice/stylisch/fresh||+cool
+nackt/fkk||+nervt
+springend/huepfend/federnd||+feder
+musikalisch/laut/singend||+musik
+leuchtend/strahlend/hell/glaenzend||+licht
+dunkel/finster/duester/dunkl|c=#2a2440|+gruselig
+gruselig/unheimlich/creepy/horror||+gruselig
+magnetisch||+magnet
+bewaffnet/schwer bewaffnet||+waffe +schuss
+reitbar||+reitbar
+klauend/diebisch||+klaut
+hungrig/ausgehungert||+hungrig
+galaktisch/kosmisch/ausserirdisch/intergalaktisch|c=#4a3a9a|+weltraum +fliegt
+geruehrt/verrueckt/crazy/irre/random/wild geworden|c=bunt|+trip

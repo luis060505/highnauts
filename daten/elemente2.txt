@@ -1,0 +1,256 @@
+; ---- TIERE ----
+#tier|#a9773a #f2d6a8|76x56|lebt tier
+Hund/Köter/Wauwau/Töle|tier.schlapp||76x56|treu fleischfresser
+Pitbull/Kampfhund/Bulldogge/Listenhund|tier.dick+spitz+kurz|#8a94a8 #fff|80x58|feind fleischfresser
+Schäferhund/Polizeihund|tier.spitz+buschig|#8a5a2b #2a2024|86x64|treu fleischfresser
+Dackel|tier.schlapp+kurz|#7a3f1e #c98b4a|78x38|treu fleischfresser
+Pudel|tier.wolle+schlapp|#fff #ffe0e8|70x60|treu
+Husky|tier.spitz+buschig+maske|#6a7488 #fff|80x62|treu fleischfresser
+Chihuahua|tier.spitz|#e0b47a #fff|40x34|feind
+Welpe|tier.schlapp|#d9a86a #fff|44x36|treu
+Katze/Kätzchen/Mieze|tier.spitz+lang|#ff9a3b #fff|60x48|raub
+Schwarze Katze/Kater Katze|tier.spitz+lang|#2a2438 #554|60x48|raub gruselig
+Fuchs|tier.spitz+buschig|#ff7a2a #fff|74x52|raub
+Wolf|tier.spitz+buschig+zahn|#6a7488 #cfd6e4|88x66|raub feind fleischfresser
+Löwe|tier.maehne+lang+dick|#f0b03a #a85a1e|110x80|raub feind fleischfresser
+Tiger|tier.streifen+rund+lang|#ff9a2b #2a2024|112x78|raub feind fleischfresser
+Panther/Puma/Jaguar|tier.rund+lang|#2a2438 #4a4060|106x70|raub feind fleischfresser
+Leopard/Gepard|tier.flecken+rund+lang|#ffca5a #8a5a2b|104x70|raub feind schnell reitbar
+Bär/Braunbär/Grizzly|tier.rund+dick+ohne|#8a5a2b #d9a86a|120x88|raub feind fleischfresser
+Eisbär|tier.rund+dick+ohne|#f4f8ff #cfd6e4|124x90|raub feind schwimmt
+Panda|tier.rund+dick+ohne+maske|#fff #2a2438|104x80|vegetarier
+Waschbär|tier.spitz+buschig+maske|#8a94a8 #333|58x44|klaut
+Dachs|tier.maske+kurz|#6a6a78 #fff|64x40
+Maus|tier.gross+lang+kurz|#b8bccb #ffc|34x26|beute
+Ratte|tier.gross+lang+kurz|#6a6472 #f3b|42x30|beute
+Hamster|tier.rund+dick+ohne+kurz|#f0b06a #fff|38x32|beute vegetarier
+Meerschweinchen|tier.rund+dick+ohne+kurz+flecken|#c98b4a #fff|46x34|beute vegetarier
+Hase/Kaninchen/Karnickel/Rammler|tier.hase+ohne|#d9c8b0 #fff|52x46|beute vegetarier schnell
+Eichhörnchen|tier.spitz+buschig|#c8602a #ffe0b0|42x40|beute
+Igel|tier.stachel+kurz+ohne|#d9b48a #6a4a2a|50x36|stachel
+Stachelschwein|tier.stachel+kurz+ohne|#5a4a42 #eee|70x50|stachel
+Biber|tier.zahn+kurz|#7a4a2a #d9a86a|60x42|schwimmt vegetarier
+Otter|tier.kurz+lang|#7a5a42 #e8d0b0|66x40|schwimmt
+Pferd/Gaul/Hengst/Stute|tier.maehne+hals+buschig|#a0602a #3a2014|130x116|reitbar schnell vegetarier
+Pony|tier.maehne+hals+buschig|#e8c08a #fff|92x80|reitbar vegetarier
+Esel|tier.hase+lang|#8a8a98 #eee|96x82|reitbar vegetarier
+Einhorn|tier.maehne+hals+einhorn+buschig|#fff #ff8ad8 #ffd84a|130x120|reitbar schnell magisch liebe
+Zebra|tier.streifen+hals|#fff #2a2438|122x104|reitbar vegetarier
+Kuh|tier.flecken+hoerner+schnauze+dick|#fff #3a2f3f|124x84|vegetarier milch
+Bulle/Stier/Ochse|tier.hoerner+schnauze+dick|#6a3a22 #e8b48a|136x94|feind reitbar
+Büffel/Bison/Yak|tier.hoerner+wolle+dick|#6a4a32 #3a2a1e|140x98|vegetarier reitbar
+Schwein/Sau/Ferkel|tier.spitz+dick+schnauze+kurz|#ff9ab8 #ffc8d8|86x56|beute
+Wildschwein/Eber/Keiler|tier.spitz+dick+zahn+schnauze+kurz|#5a4a42 #8a6a5a|92x62|feind
+Schaf/Lamm|tier.wolle+ohne|#fff6ea #4a4050|84x64|beute vegetarier
+Schwarzes Schaf|tier.wolle+ohne|#3a3448 #887|84x64|beute vegetarier
+Ziege/Geißbock|tier.hoerner+ohne|#e8dcc8 #b8a890|80x66|vegetarier
+Alpaka/Lama|tier.hals+wolle+ohne|#f0dcc0 #fff|88x100|vegetarier reitbar
+Kamel/Dromedar|tier.hals+hoecker|#d9a860 #b8843a|140x128|reitbar vegetarier
+Giraffe|tier.hals+flecken+hoerner|#ffd06a #a8602a|130x220|vegetarier reitbar
+Elefant|tier.gross+ruessel+dick|#8a94ac #a8b2c8|170x130|reitbar schwer vegetarier wasser
+Mammut|tier.gross+ruessel+dick+wolle+zahn|#8a5a3a #6a3f26|180x140|reitbar schwer
+Nashorn/Rhino|tier.nase+dick+kurz|#8a90a2 #a8aec0|150x90|feind reitbar schwer
+Nilpferd/Hippo|tier.dick+rund+schnauze+kurz|#8a7a9a #c8a0b8|150x90|feind schwer schwimmt
+Hirsch/Rentier/Elch|tier.geweih+hals|#9a6236 #e8d0b0|118x110|reitbar vegetarier
+Reh/Bambi/Kitz|tier.hase+hals+flecken|#c98a4a #fff|84x82|beute vegetarier
+Faultier|tier.rund+maske+ohne|#a89878 #5a4a3a|72x54|langsam kifft
+Känguru|tier.hase+lang+dick|#c98a5a #f0d8b8|96x90|reitbar feder
+Koala|tier.gross+dick+ohne|#9aa4b8 #fff|60x56|vegetarier langsam
+Affe/Schimpanse|tier.gross+lang|#7a4a2a #e8b888|70x64|klaut
+Gorilla|tier.rund+dick+ohne|#3a3646 #6a6478|110x94|feind schwer
+Orang-Utan|tier.gross+wolle|#d8662a #f0b888|94x82
+Gürteltier|tier.panzer+hase+kurz|#c8a890 #9a7a6a|64x44|schutz
+Schildkröte|tier.panzer+kurz+ohne|#7ab85a #3f7a3a|72x46|langsam schwimmt schutz
+Riesenschildkröte|tier.panzer+kurz+ohne|#8a9a5a #5a6a3a|180x110|langsam reitbar schwimmt fest
+Stinktier/Skunk|tier.buschig+streifen|#2a2438 #fff|64x50|stinkt gift
+Fennek/Wüstenfuchs|tier.hase+buschig|#f0c888 #fff|52x44
+Hyäne|tier.rund+flecken+zahn|#b89a6a #5a4632|88x66|feind fleischfresser
+Ameisenbär/Tapir|tier.ruessel+buschig|#6a6472 #fff|92x60
+Höllenhund/Zerberus|tier.spitz+zahn+hoerner|#7a1a22 #ff7a1a|120x88|feind heiss gruselig
+Salamander/Eidechse/Gecko/Echse|tier.kurz+lang+flecken|#4fc87a #ffd23f|56x26|beute
+Chamäleon|tier.kurz+lang|#7ad84a #ff8a3a|60x34
+Krokodil/Alligator|tier.kurz+lang+stachel+schnauze+zahn|#4a8a4a #7ab86a|150x60|feind schwimmt raub fleischfresser
+Leguan/Waran|tier.kurz+lang+stachel|#6a9a5a #a8c87a|90x38
+Vogel/Spatz/Meise|vogel|#5aa8e8 #3a78c8|40x38|fliegt beute
+Adler|vogel.schnabel|#6a4226 #f6f0e0|96x78|fliegt raub reitbar
+Falke/Habicht/Bussard|vogel|#9a6a42 #5a3a22|64x54|fliegt raub
+Geier|vogel.hals+schnabel|#4a3a42 #2a2028|86x80|fliegt gruselig
+Rabe/Krähe|vogel|#2a2438 #1a1626 #445|52x46|fliegt klaut gruselig
+Taube|vogel|#9aa4b8 #6a7488|44x38|fliegt beute stinkt
+Weiße Taube/Friedenstaube|vogel|#fff #dfe6f2|46x40|fliegt liebe
+Möwe|vogel|#fff #9aa4b8|58x46|fliegt klaut
+Papagei/Ara|vogel.schopf+schnabel|#e2372e #3a8ae8 #ffd23f|56x62|fliegt
+Kolibri|vogel.schnabel|#3fd0a0 #e24fa0|28x24|fliegt schnell
+Eule/Uhu|vogel.eule+steh|#8a6242 #e8d0b0|48x64|fliegt raub
+Ente|vogel|#f4f0e0 #ddd #ff9a2b|52x46|schwimmt beute
+Quietscheente/Gummiente|vogel|#ffd62b #f0b800 #ff7a1a|44x40|schwimmt spiel -lebt -tier
+Schwan|vogel.hals|#fff #dfe6f2|88x82|schwimmt
+Gans|vogel.hals|#f4f0e6 #c8ccd8|70x70|feind schwimmt
+Flamingo|vogel.hals+bein|#ff8ab8 #ff5a98|70x110
+Storch|vogel.hals+bein+schnabel|#fff #2a2438 #e33|76x116|fliegt
+Strauß/Emu|vogel.hals+bein|#3a3446 #fff|96x150|reitbar schnell
+Pfau|vogel.rad+hals|#2a6ad8 #3fae7a|120x100|liebe
+Huhn/Henne/Hühnchen|vogel.schopf|#fff #f0e0c8 #e2372e|52x50|beute ei
+Hahn/Gockel|vogel.schopf|#c8602a #2a5a4a #e2372e|58x60|feind
+Küken|vogel|#ffe14d #ffc62b|26x26|beute
+Truthahn/Pute|vogel.rad|#7a4226 #c8602a|84x76|beute
+Pinguin|vogel.steh|#2a2f4a #fff|48x68|schwimmt
+Fledermaus|fledermaus|#4a3a5a|64x44|fliegt gruselig
+Fisch/Karpfen/Forelle|fisch|#ff9a3b #ffc86a|50x34|schwimmt beute essbar wassertier
+Goldfisch|fisch|#ff8a1a #ffd23f|34x26|schwimmt beute wassertier
+Clownfisch|fisch.streifen|#ffd23f #7a3a8a|44x32|schwimmt beute wassertier
+Kugelfisch|fisch.dick+stachel|#ffe08a #d8a03a|56x50|schwimmt gift stachel wassertier
+Piranha|fisch.dick+hai|#4a6a8a #e33|46x36|schwimmt feind wassertier fleischfresser
+Hai/Haifisch/Weißer Hai|fisch.hai|#6a86a4 #4a6684|180x80|schwimmt feind raub wassertier fleischfresser
+Laserhai|fisch.hai|#6a86a4 #5ff|190x84|schwimmt feind schuss strom wassertier
+Fliegender Hai/Tornadohai|fisch.hai|#7a6ab8 #4a3a8a|180x80|fliegt feind raub
+Delfin|fisch.hai|#7ab0d8 #4a88b8|130x62|schwimmt reitbar wassertier liebe
+Wal/Blauwal|fisch.dick|#3a6aa8 #2a4a7a|290x130|schwimmt reitbar schwer wassertier wasser
+Orca/Killerwal|fisch.dick+hai|#2a2438 #1a1626|230x110|schwimmt feind wassertier
+Schwertfisch|fisch.schwert|#4a7ab8 #2a4a8a|120x50|schwimmt waffe wassertier
+Aal/Zitteraal|schlange|#4a5a3a #ffe14d|90x34|schwimmt strom wassertier
+Seepferdchen|schlange|#ff9ad0 #ffd23f|40x60|schwimmt wassertier
+Qualle|krake.qualle|#ff9ae0|56x70|schwimmt gift wassertier
+Krake/Oktopus/Tintenfisch|krake|#c84a8a|90x84|schwimmt wassertier
+Riesenkrake/Kraken|krake|#7a2a5a|280x260|schwimmt feind schwer gruselig wassertier
+Krabbe/Krebs/Hummer|krabbe|#e8482a|66x46|schwimmt beute
+Seestern|wetter.stern+lieb|#ff9a5a|44x44|schwimmt wassertier
+Robbe/Seehund/Seelöwe|fisch.dick|#8a94a8 #6a7488|96x54|schwimmt wassertier
+Frosch/Kröte|frosch|#5ac84a #e8ffb0|46x36|schwimmt beute feder
+Schlange/Kobra/Python/Viper|schlange|#5fae3a #ffe14d|84x54|feind gift
+Riesenschlange/Anakonda|schlange|#3a7a3a #c8d84a|220x120|feind
+Regenwurm/Wurm|schlange.wurm|#e88a8a|40x20|beute
+Raupe|schlange.wurm|#8ad84a|52x26|beute
+Schnecke|schnecke|#c98a4a #f0d0a0|50x40|langsam beute
+Spinne/Tarantel/Vogelspinne|kaefer.spinne|#3a2f46|54x40|feind gruselig gift
+Riesenspinne|kaefer.spinne|#3a2438|180x120|feind gruselig gift reitbar
+Skorpion|kaefer.skorpion|#a8602a|64x44|feind gift
+Käfer/Marienkäfer|kaefer.punkte|#e2372e|34x26|beute
+Ameise|kaefer|#5a2a1a|28x18|beute
+Biene/Wespe/Hornisse/Hummel|kaefer.fluegel+streifen|#ffd23f #dff3ff|38x32|fliegt stachel feind
+Stubenfliege/Fliege/Mücke/Moskito|kaefer.fluegel|#4a4a5a #cfe8ff|26x22|fliegt beute nervt
+Schmetterling/Falter/Motte|kaefer.fluegel+falter|#ff8ad0 #8a6aff|46x44|fliegt liebe
+Glühwürmchen|kaefer.fluegel|#ffe14d #dfffb0|24x20|fliegt licht
+Kakerlake/Schabe|kaefer|#7a3f1e|36x22|stinkt beute
+Heuschrecke/Grashüpfer/Zikade|kaefer.fluegel|#7ac84a #cfe88a|40x28|feder beute
+; ---- FABELWESEN / MONSTER / DINOS ----
+#monster|#8a5ad0|90x100|lebt feind gruselig
+Monster/Ungeheuer/Biest
+Yeti/Bigfoot/Schneemensch|monster.fell|#e8f0ff|110x130|eis
+Zyklop|monster.zyklop|#d88a4a|130x160|schwer
+Oger/Troll|monster.punkte|#7aa84a #4a6a2a|110x130|schwer
+Kobold/Goblin|mensch.spitzohr+glatze+zahn|#6a4a2a #4a3a2a #7ac84a|32x62|klaut
+Schleim/Slime/Glibber|monster.lieb|#7aea5a|60x50|feder -feind -gruselig
+Dämon/Teufel/Satan|mensch.hoerner+boese+fluegel+glatze|#7a1a22 #4a1018 #e2473a|54x110|heiss
+Engel|mensch.heilig+fluegel+robe+lang|#fff #fff #e9b489 #ffd86a|52x106|fliegt heilt liebe -feind -gruselig
+Geist/Gespenst/Phantom|geist|#f0f4ff|58x74|fliegt durch
+Zombie/Untoter|mensch.arme+zombie+boese|#6a7a5a #4a4a5a #9ac87a #3a4a2a|46x94|infiziert langsam
+Vampir/Blutsauger|mensch.umhang+zahn+boese|#2a2438 #1a1626 #f0e8f0 #a01828|48x98|lichtscheu
+Werwolf|monster.fell+hoerner|#6a4a32|100x130|raub schnell
+Mumie|mensch.arme+glatze+boese|#f0e6c8 #e0d2a8 #f0e6c8|46x96|brennbar langsam
+Skelett/Gerippe|mensch.glatze+boese|#e8e4d8 #ccc8b8 #fffdf0|44x94|waffe
+Sensenmann/Tod|mensch.robe+boese+stab|#1f1a2e #1f1a2e #f4f0e0 #111|54x110|waffe
+Hexe|mensch.hexe+robe+lang|#5a2a7a #333 #b8d88a #ff7a2a|48x100|magisch gift
+Zauberer/Magier/Druide|mensch.hexe+robe+bart+stab|#3a4ad8 #333 #e9b489 #e8ecf8|50x106|magisch -feind -gruselig
+Fee/Elfe Fee|mensch.fluegel+kleid+lang+spitzohr|#ff9ad8 #ffc8e8 #f0c8a8 #ffe14d|28x50|fliegt magisch heilt -feind -gruselig
+Elf/Elb|mensch.spitzohr+lang|#4a8a4a #5a4a32 #f0c8a8 #ffe08a|42x100|schuss -feind -gruselig
+Zwerg|mensch.bart+helm|#8a3a2a #4a3a2a #e9b489 #c8602a|44x62|werkzeug -feind -gruselig
+Gartenzwerg|mensch.bart+hexe|#3a6ad8 #5a3a22 #e9b489 #e33|34x54|deko -lebt -feind -gruselig
+Riese/Gigant/Titan|mensch.bart+boese|#8a6a42 #5a4a3a #e0a880 #6a3a1e|130x290|schwer
+Meerjungfrau/Nixe|mensch.lang+kleid|#3fc8a8 #2aa088 #f0c8a8 #e2472a|52x90|schwimmt liebe -feind -gruselig
+Alien/Außerirdischer/Marsmensch|mensch.antenne+glatze|#6a4ad8 #4a3a9a #8aea6a|42x84|technik kifft -feind -gruselig
+Böser Alien/Invasor|mensch.antenne+glatze+boese|#e2475f #a02a4a #c89aff|42x84|schuss strom
+Drache|dino.fluegel+zacken+hoerner|#e2472a #ffb03a|210x180|fliegt heiss reitbar
+Eisdrache/Frostdrache|dino.fluegel+zacken+hoerner|#7ad0ff #e8f8ff|210x180|fliegt eis reitbar
+Babydrache|dino.fluegel+hoerner|#b06aff #ffd0ff|70x62|fliegt heiss -feind -gruselig
+Greif|vogel.schnabel|#d8a04a #fff|150x110|fliegt reitbar -feind -gruselig
+Phönix/Feuervogel|vogel.schopf+rad|#ff7a1a #ffd23f #ffe14d|120x96|fliegt heiss licht reitbar -feind -gruselig
+Pegasus|tier.maehne+hals+stachel|#fff #a8d8ff|136x120|fliegt reitbar schnell -feind -gruselig
+Seeungeheuer/Leviathan|dino.langhals+zacken|#3a8a8a #8ae0c8|280x200|schwimmt schwer
+Wolpertinger|tier.hase+geweih|#a9773a #e8d8b8|54x52|-feind -gruselig
+Basilisk|schlange|#3a8a5a #e33|180x110|gift
+T-Rex/Tyrannosaurus/Dino/Dinosaurier|dino|#5fae4a #d8f0a8|200x190|raub schwer fleischfresser -gruselig
+Raptor/Velociraptor|dino.zacken|#c87a3a #f0d0a0|110x100|raub schnell reitbar fleischfresser -gruselig
+Langhals/Brontosaurus/Brachiosaurus|dino.langhals|#6a8ad8 #c8d8ff|260x230|reitbar schwer vegetarier -feind -gruselig
+Triceratops|tier.nase+hoerner+dick|#c88a4a #e8c890|170x110|reitbar schwer vegetarier -feind -gruselig
+Stegosaurus|tier.stachel+dick+lang|#7ab85a #ff8a3a|180x120|schwer vegetarier -feind -gruselig
+Flugsaurier/Pterodaktylus|fledermaus|#c88a5a|170x100|fliegt reitbar -gruselig
+Roboter/Androide|roboter|#8ab8e8 #c8d8f0|64x96|technik metall strom -feind -gruselig
+Killerroboter/Kampfroboter|roboter.boese|#e2475f #4a4a5a|90x130|technik metall strom schuss schwer
+Mech/Riesenroboter/Kampfläufer|roboter|#ffb02b #4a5a7a|190x290|technik metall reitbar schwer schuss -feind -gruselig
+Vogelscheuche|mensch.cowboy+arme|#c8843a #6a5a3a #f0d090 #a8742a|56x104|brennbar abschreck -lebt -feind
+Schneemann|schneemann|#fff|56x84|eis -lebt -feind -gruselig
+Voodoopuppe|mensch.glatze+boese|#b88a5a #b88a5a #b88a5a|30x52|magisch brennbar -lebt -feind
+; ---- MENSCHEN (alle erwachsen) ----
+#mensch|#4a8ad8 #33415c #e9b489 #3a2417|44x96|lebt mensch
+Mann/Typ/Kerl/Mensch/Dude/Alman
+Frau/Dame|mensch.lang|#e24f8a #4a3a6a #e9b489 #8a4a22
+Kumpel/Freund/Bruder/Bro/Digga/Atze/Homie|mensch.kappe|#ff9a2b #33415c #d9a27a #2a4a8a||kifft
+Freundin/Schwester|mensch.lang|#8a5ad0 #2a2438 #d9a27a #2a1a14
+Oma/Omi/Großmutter|mensch.robe+brille+afro|#b88ad8 #333 #f0c8a8 #e8ecf4|42x84|kocht
+Opa/Opi/Großvater/Rentner|mensch.schnauz+brille+glatze|#8a7a5a #4a4a5a #f0c8a8 #e8ecf4|44x88
+Mutter/Mama/Mutti Mama|mensch.lang+schuerze|#e2705a #4a4a6a #e9b489 #6a3a1e||kocht
+Vater/Papa|mensch.schnauz|#4a7a5a #3a3a4a #e9b489 #4a2a18
+Trapper/Gigolo/Player|mensch.sonne+kette|#f4f0ff #22242e #e0a880 #15101f
+Driller/Dadash|mensch.ninja+kette|#22252e #2f3340 #e0a880 #6a4022
+Rapper/Gangsterrapper/MC|mensch.kappe+kette+bart|#e2372e #22242e #b87a52 #111||musik
+Gangster/Mafioso/Mafiaboss/Pate|mensch.zylinder+sonne+boese|#3a3a4a #2a2a38 #e9b489 #222||schuss geldgeil
+Türsteher/Bouncer/Security|mensch.glatze+sonne+boese|#15151f #15151f #d9a27a|58x106|schwer
+Barkeeper/Kellner|mensch.schnauz+weste|#f4f4f4 #22242e #e9b489 #3a2417
+DJ|mensch.kappe+sonne|#a03ae8 #22242e #d9a27a #22f||musik tanz
+Tänzer/Tänzerin/Partygast|mensch.afro|#ff5aa8 #ffd23f #b87a52 #2a1a14||tanz
+Rockstar/Punk/Metalhead|mensch.iro|#22242e #a02a2a #f0c8a8 #ff3a8a||musik
+Sänger/Sängerin|mensch.lang|#ffd23f #ff5aa8 #e9b489 #4a2a18||musik
+Polizist/Bulle Polizei/Cop/Polizei/Bullen|mensch.kappe+stern|#2a4a8a #1f2f5a #e9b489 #1f2f5a||polizei schuss
+Zivilbulle/Zivi/Kommissar|mensch.schnauz+sonne|#8a6a4a #4a4a5a #e9b489 #4a2a18||polizei
+Sondereinsatzkommando/SEK/Swat|mensch.ninja+helm|#22252e #22252e #e9b489 #22252e|48x98|polizei schuss schutz
+Soldat|mensch.helm+boese|#5a7a4a #4a6a3a #e9b489 #4a5a3a||schuss
+Ninja|mensch.ninja|#22202e #22202e||waffe schnell
+Samurai|mensch.helm+robe|#a02a2a #333 #e9b489 #4a3a5a||waffe
+Ritter|mensch.helm|#a8b2c8 #8a94a8 #e9b489 #7a849a||waffe schutz
+Wikinger|mensch.hoerner+bart|#8a5a3a #5a4a3a #f0c8a8 #d8702a|52x102|waffe
+Pirat/Seeräuber|mensch.bart+cowboy|#a02a2a #2a2438 #d9a27a #22202e||waffe
+Cowboy/Sheriff|mensch.cowboy+stern|#c8843a #3a5a9a #e9b489 #7a4a22||schuss
+Schamane/Häuptling|mensch.lang+stab|#b8602a #8a5a3a #c88a5a #22202e||heilt magisch
+König|mensch.krone+umhang+bart|#a03ad8 #4a2a6a #f0c8a8 #e2372e|50x100|geld
+Königin/Prinzessin|mensch.krone+robe+lang|#ff8ad0 #333 #f0c8a8 #ffe08a|48x100|geld
+Prinz|mensch.krone+umhang|#4a8ad8 #fff #f0c8a8 #2a5ab8||geld
+Arzt/Ärztin/Doktor/Sanitäter|mensch.brille|#fff #7ab8d8 #e9b489 #4a2a18||heilt
+Krankenschwester/Pfleger|mensch.lang+kappe|#fff #fff #e9b489 #e2475f||heilt
+Zahnarzt|mensch.brille|#cff0f0 #fff #d9a27a #22202e||heilt
+Koch/Bäcker|mensch.koch+schnauz|#fff #445 #e9b489 #5a3a22||kocht
+Bauer/Landwirt|mensch.cowboy+bart|#3a6ab8 #3a6ab8 #e9b489 #c8a04a||werkzeug
+Gärtner|mensch.cowboy+schuerze|#5aa84a #5a4a3a #d9a27a #c8a04a||gaertner
+Feuerwehrmann/Feuerwehrfrau|mensch.helm|#e2372e #33333f #e9b489 #ffd23f||wasser
+Bauarbeiter/Handwerker|mensch.helm+weste|#ff8a1a #3a5a9a #d9a27a #ffe14d||werkzeug
+Mechaniker/Klempner|mensch.kappe+schnauz|#3a5ab8 #3a5ab8 #e9b489 #334||werkzeug
+Astronaut/Kosmonaut/Raumfahrer|mensch.helm|#f0f4ff #d0d8ea #e9b489 #fff|52x100|technik
+Wissenschaftler/Professor/Forscher|mensch.kittel+brille+afro|#fff #445 #f0c8a8 #dfe6f2||technik
+Lehrer/Lehrerin|mensch.brille|#8a6a4a #445 #e9b489 #6a4a2a
+Richter/Anwalt|mensch.robe+afro|#22202e #22202e #e9b489 #e8ecf4
+Politiker/Präsident/Kanzler|mensch.krawatte|#2a3a6a #2a3a6a #f0c8a8 #aab||geldgeil
+Priester/Papst/Mönch|mensch.robe+glatze|#7a4a2a #333 #e9b489||heilt
+Geschäftsmann/Chef/Banker/Millionär|mensch.zylinder+schnauz|#2a2f3a #2a2f3a #e9b489 #22202e||geld geldgeil
+Dieb/Einbrecher/Räuber|mensch.ninja+muetze|#4a4a5a #22202e #e9b489 #22202e||klaut
+Clown|mensch.clown|#ff5aa8 #4ab8ff #fff #f60||spiel
+Horrorclown/Böser Clown|mensch.clown+zahn+boese|#5a3a8a #22202e #f4f4f4 #5ad8a0||feind gruselig waffe
+Weihnachtsmann/Nikolaus/Santa|mensch.muetze+bart|#e2372e #e2372e #f0c8a8 #fff|56x100|geschenk
+Superheld|mensch.umhang+ninja|#2ab8a0 #3a2a5a #e9b489 #ff9a3b|50x102|fliegt stark
+Superschurke/Bösewicht|mensch.umhang+boese+glatze|#4a2a6a #22202e #d8e8c8 #3aa84a|50x102|feind schuss
+Boxer/Kämpfer/MMA Kämpfer|mensch.boese|#e9b489 #e2372e #e9b489 #22202e|52x98|waffe
+Bodybuilder/Pumper/Muskelprotz|mensch.iro|#e0a070 #22202e #e0a070 #e8c84a|76x104|stark schwer
+Fußballer/Fußballspieler|mensch|#fff #22202e #d9a27a #22202e||spiel schnell
+Skater|mensch.muetze|#5aa84a #6a5a4a #e9b489 #e24f8a||schnell
+Surfer|mensch.lang|#e9b489 #3ac8d8 #e0a070 #ffe08a||schwimmt
+Taucher|mensch.helm|#22303f #22303f #e9b489 #3a8ae8||schwimmt
+Bademeister/Rettungsschwimmer|mensch.kappe|#ffd23f #e2372e #d9a27a #e2372e||schwimmt heilt
+Obdachloser/Penner|mensch.bart+muetze|#6a6a4a #4a4a42 #d9a27a #8a7a6a||geldgeil
+Hipster|mensch.bart+brille|#c8483a #3a4a6a #f0c8a8 #8a4a22
+Nerd/Hacker/Programmierer|mensch.brille|#4aa86a #445 #f0c8a8 #5a3a22||technik
+Gamer|mensch.lang+kappe|#22202e #445 #f0c8a8 #5a3aa8||technik
+Influencer/Influencerin|mensch.lang+sonne|#ffb0d8 #fff #e0a880 #ffe08a||nervt
+Nachbar/Spießer|mensch.schnauz+brille+boese|#c8b88a #6a5a4a #f0c8a8 #8a7a6a||nervt
+Nudist/FKK Nachbar|zensur|#000|80x100|lebt nervt
+Betrunkener/Säufer/Alkoholiker|mensch.bart|#7a5a3a #4a4a5a #f09a8a #5a3a22||saeuft
+Statue/Denkmal|mensch.robe|#a8b0b8 #a8b0b8 #a8b0b8 #889098|60x120|schwer fest -lebt -mensch
+Schaufensterpuppe|mensch.glatze|#e8d8c8 #e8d8c8 #e8d8c8||brennbar -lebt -mensch

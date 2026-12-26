@@ -1,0 +1,30 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - spiel-daten:/data
+    environment:
+      COOKIE_SECURE: "1"
+    networks:
+      proxy:
+        aliases:
+          - highnauts-app
+    mem_limit: 256m
+    memswap_limit: 256m
+    cpus: 1
+    pids_limit: 80
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+volumes:
+  spiel-daten:
+networks:
+  proxy:
+    external: true

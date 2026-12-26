@@ -1,0 +1,122 @@
+; ---- NATUR, WETTER, WELTALL ----
+#baum|#4aae4a|130x190|pflanze brennbar
+Baum/Laubbaum/Eiche/Buche/Linde/Ahorn
+Apfelbaum|baum.frucht|#4aae4a #8a5430 #e2372e|140x190|essbar
+Orangenbaum|baum.frucht|#4aae4a #8a5430 #ff9a2b|140x190|essbar
+Kirschbaum/Kirschblütenbaum|baum|#ffb0d8|150x190|liebe
+Tannenbaum/Tanne/Fichte/Nadelbaum/Kiefer|baum.nadel|#2f8a5a|120x210
+Weihnachtsbaum/Christbaum|baum.nadel+kugeln|#2f8a5a|130x220|licht deko
+Palme/Kokospalme|baum.palme|#4ac86a #b8844a|150x210|schatten
+Toter Baum/Kahler Baum|baum.kahl|#6a4a3a #6a5242|130x190|gruselig
+Mammutbaum/Riesenbaum|baum|#3a8a3a|280x460|schwer
+Bonsai|baum|#5aae5a|56x60|deko
+Wald|baum|#3a9a4a|340x240
+Holz/Baumstamm/Brennholz/Holzscheit/Stamm|fleisch.wurst|#a9713c|110x40|fest -pflanze
+Ast/Stock/Zweig/Holzstock|stiel|#8a5a2b #8a5a2b|14x74|waffe -pflanze
+Blume/Gänseblümchen/Blümchen|pflanze|#fff #3aa655 #ffd23f|40x60|liebe
+Sonnenblume|pflanze|#ffd23f #3aa655 #7a4a22|50x120|liebe
+Rose|pflanze.rose|#e2375a|36x70|liebe stachel
+Tulpe|pflanze.tulpe|#ff5a8a|34x62|liebe
+Orchidee/Lilie|pflanze.topf|#d88af0|44x74|liebe
+Fleischfressende Pflanze/Venusfliegenfalle|pflanze.tulpe+zaehne|#e24f6a|70x110|lebt feind fleischfresser
+Blumenstrauß/Strauß Blumen|baum|#ff8ab8 #5aae5a|50x66|liebe
+Topfpflanze/Zimmerpflanze|pflanze.topf|#6ac85a|44x70|deko
+Kaktus|pflanze.kaktus|#4a9a5a #ff8ab8|56x90|stachel -brennbar
+Busch/Strauch/Hecke|pflanze.busch|#4a9a4a|100x64
+Beerenbusch|pflanze.busch|#4a9a4a #e2375a|100x64|essbar
+Gras/Rasen/Wiese|pflanze.gras|#5ac84a|90x40|weed
+Getreide/Weizenfeld/Weizen Korn|pflanze.halm|#e8c04a|70x80|essbar
+Schilf/Bambus|pflanze.halm|#6ab84a|60x120
+Farn|pflanze.gras|#3a9a5a|80x60
+Kleeblatt/Vierblättriges Kleeblatt/Glücksklee|baum|#3ac85a|34x44|magisch
+Seerose|pflanze|#ff9ad8 #3aa655|60x34|schwimmt
+Alge/Seetang|pflanze.gras|#2a8a6a|50x80|schwimmt -brennbar
+Heu/Heuballen/Stroh|flasche.fass|#e8c85a|80x70|fest feder
+Stein/Fels/Felsen/Felsbrocken|stein|#8a90a2|80x60|schwer waffe fest -pflanze -brennbar
+Kieselstein/Kiesel|stein|#a8aebc|24x18|waffe wurf -pflanze -brennbar
+Stoned Stein/Bekiffter Stein|stein.gesicht|#8a9a8a|80x64|schwer kifft -pflanze -brennbar
+Ziergeröll/Geröll/Schotter|haufen|#8a90a2|90x44|-pflanze -brennbar
+Kristall/Kristalle/Bergkristall|stein.kristall|#b88aff|70x80|magisch licht -pflanze -brennbar
+Kohle/Steinkohle/Grillkohle|stein|#2a2838|50x36|-pflanze
+Meteorit/Meteor/Asteroid|rund.krater|#7a6a6a|90x90|heiss schwer weltraum explosiv -pflanze -brennbar
+Komet|wetter.komet|#ffe08a #ff8a3a|150x70|heiss schwebt weltraum -pflanze -brennbar
+Berg/Gebirge/Alpen|stein.berg|#7a8a9a|360x260|schwer fest -pflanze -brennbar
+Hügel|haufen|#6ab85a|260x100|fest schwer -brennbar
+Sand/Sandhaufen/Strand|haufen|#f0d08a|100x44|loescht -pflanze -brennbar
+Sandburg|haus.schloss|#f0d08a #e0b86a|110x80|-pflanze -brennbar
+Erde/Dreck/Matsch/Schlamm|haufen|#7a5236|80x40|samenboden -pflanze -brennbar
+Insel|haufen|#f0d08a #5ac84a|320x90|fest schwimmt schwer -brennbar
+Pfütze|tropfen.pfuetze|#5ab8ff|110x24|wasser -pflanze -brennbar
+See/Teich/Pool/Schwimmbecken/Swimmingpool|tropfen.pfuetze|#4ab0f0|260x60|wasser -pflanze -brennbar
+Meer/Ozean/Tsunami/Flutwelle/Welle|wetter.welle|#2a8ad8|300x190|wasser gefahr -pflanze -brennbar
+Wassertropfen/Tropfen|tropfen|#5ab8ff|28x40|wasser -pflanze -brennbar
+Träne|tropfen|#a8e0ff|18x26|wasser nervt -pflanze -brennbar
+Blut/Blutlache|tropfen.pfuetze|#c8182a|80x20|gruselig -pflanze -brennbar
+Öl/Erdöl/Ölfass|flasche.fass:ÖL|#33333f|70x86|explosiv rutsch -pflanze
+Giftmüll/Atommüll/Giftfass|flasche.fass:☢|#d8c82a|70x86|gift schwer -pflanze -brennbar
+Schleimpfütze/Rotz|tropfen.pfuetze|#9ae85a|70x20|rutsch kleb -pflanze -brennbar
+Eiswürfel/Eisblock/Eisklotz|kasten.rund|#c0ecff #e8faff|60x60|eis fest -pflanze -brennbar
+Eisberg/Gletscher|stein.kristall|#c0ecff|260x170|eis fest schwer schwimmt -pflanze -brennbar
+Eiszapfen|moehre|#d0f4ff #d0f4ff|22x64|eis waffe -pflanze -brennbar
+Schneeball|rund|#fff|28x28|eis wurf -pflanze -brennbar
+Schnee/Schneehaufen/Lawine|haufen|#fff #dfe6f2|120x50|eis -pflanze -brennbar
+Schneeflocke/Schneefall|wetter.flocke|#bfeaff|44x44|eis schwebt -pflanze -brennbar
+Wolke|wetter.wolke|#fff|140x76|schwebt fest -pflanze -brennbar
+Regenwolke/Regen/Regenschauer|wetter.wolke+regen|#8a9ac8 #5ab8ff|150x100|schwebt regen wasser -pflanze -brennbar
+Gewitterwolke/Gewitter/Unwetter/Sturm|wetter.wolke+blitz+regen|#5a5a7a #5ab8ff|160x110|schwebt regen strom gefahr -pflanze -brennbar
+Schneewolke/Schneesturm|wetter.wolke+schnee|#dfe8f8|150x100|schwebt eis -pflanze -brennbar
+Freundliche Wolke/Wölkchen|wetter.wolke+auge|#ffe0f4|130x76|schwebt liebe fest -pflanze -brennbar
+Tornado/Wirbelsturm/Hurrikan/Orkan|wetter.tornado|#a8b0c8 #7a849a|150x230|wind sog gefahr -pflanze -brennbar
+Wind/Böe|wetter.rauch|#d8ecff|90x50|wind schwebt -pflanze -brennbar
+Regenbogen|wetter.regenbogen|#fff|280x140|schwebt liebe magisch -pflanze -brennbar
+Mond/Halbmond|wetter.mond|#ffeeb0|100x110|schwebt licht weltraum -pflanze -brennbar
+Vollmond|rund.krater|#ffeeb0|110x110|schwebt licht weltraum -pflanze -brennbar
+Stern/Sternschnuppe|wetter.stern+lieb|#ffe14d|64x64|schwebt licht magisch weltraum -pflanze -brennbar
+Erdkugel/Erde Planet/Globus/Planet/Welt|rund.kont|#4a9ae8 #5ac85a|110x110|schwebt weltraum -pflanze -brennbar
+Mars|rund.krater|#d8603a|96x96|schwebt weltraum -pflanze -brennbar
+Saturn/Jupiter/Uranus|rund.ring+streifen|#e8b86a #c8904a|130x120|schwebt weltraum -pflanze -brennbar
+Schwarzes Loch/Black Hole|wetter.loch|#a05aff #ffb05a|130x120|schwebt loch weltraum -pflanze -brennbar
+Portal/Wurmloch/Dimensionstor|wetter.portal|#ff8a2a #ffd86a|80x130|portal magisch -pflanze -brennbar
+Zeitloch/Blaues Portal|wetter.portal|#2a8aff #8ad8ff|80x130|portal magisch -pflanze -brennbar
+; ---- MAGIE, MEDIZIN, SONSTIGES ----
+#stiel.zauber|#ffe14d #5a3a8a|40x80|magisch
+Zauberstab/Magischer Stab
+Wunderlampe/Lampe Wunder|lampion|#ffd23f #ffd23f|60x40|geld
+Kristallkugel/Glaskugel|rund|#b8a8ff|50x50|zerbrechlich
+Hufeisen/Glücksbringer|bogenform|#c8a03a|40x40|metall
+Traumfänger|rund.kern|#e8c89a|50x60|schlaf
+Pentagramm/Ritualkreis|wetter.stern|#c8243a|70x64|gruselig
+Kreuz/Kruzifix|kreuzform|#ffd23f #ffd23f|40x64|vampirschutz -magisch
+Weihwasser|flasche:HEILIG|#a8e8ff #ffd23f|30x56|wasser vampirschutz -magisch
+Hexenbesen/Fliegender Besen|stiel.besen|#c8843a #5a3a22|40x110|luft fahrzeug brennbar
+Pille/Tablette/Medikament/Aspirin/Ibu|pille|#e2475f #fff|44x24|heilt essbar -magisch
+Viagra/Blaue Pille/Potenzpille|pille.rund|#4a8aff|34x24|schub wachs essbar -magisch
+Rote Pille|pille|#e2372e #a01a1a|44x24|trip essbar -magisch
+Pflaster/Verband/Verbandskasten/Erste Hilfe Kasten|kasten.flach+klein:✚|#fff #e33 #e33|64x50|heilt -magisch
+Defibrillator/Defi|kasten.flach+klein:⚡|#e2372e|64x50|heilt strom technik -magisch
+Krankenbett|moebel.bett|#8ad8d8 #c8d0e0|170x84|heilt sitz fest -magisch
+Klon/Klonmaschine|kasten.kabine+taste|#8a94b8|90x150|technik strom
+Virus/Bakterie/Corona|fisch.dick+stachel|#7ae84a #3a8a3a|50x46|gift fliegt feind lebt -magisch
+Gehirn/Hirn|haufen.kacke|#ff9ab8|50x44|essbar gruselig -magisch
+Auge/Augapfel|rund.kern|#fff|40x40|gruselig fliegt -magisch
+Nichts/Leere|wetter.rauch|#ffffff|20x14|schwebt -magisch
+Antimaterie|wetter.portal|#33333f #a03ae8|60x60|explosiv mega schwebt brennbar -magisch
+Kuckucksuhr|haus|#8a5a2b #6a3a1a|56x66|laut -magisch
+Schlafmütze|kleid.kappe|#4a5ad8 #fff|56x44|schlaf kleidung -magisch
+Snus/Kautabak/Nikotinbeutel|rund.kern|#dfe6f2|34x34|schub essbar -magisch
+Räucherstäbchen|stiel.streich|#a86a3a|10x60|rauch brennbar liebe -magisch
+Kompost/Misthaufen|haufen|#6a5236 #4aae4a|90x50|duenger stinkt -magisch
+Sprinkler/Rasensprenger|stiel.gabel|#4a8ad8 #889|40x50|wasser regen -magisch
+Wasserhahn|hahn|#c8d0e0|40x50|wasser metall -magisch
+Rohrbombe/Selbstgebastelter Knaller|bombe.dynamit|#889 #e33|56x20|explosiv brennbar -magisch
+Schwarzpulver|haufen|#3a3a48|56x30|explosiv brennbar -magisch
+Hundeleine/Leine|platte.seil|#e2475f|80x20|kleb -magisch
+Bollerwagen/Handwagen|wagen|#e2372e|90x54|fahrzeug -magisch
+Einrad/Balancierer|einrad|#e24f8a #889|50x90|fahrzeug spiel -magisch
+Gummihuhn|vogel.schopf|#ffe14d #ffc62b #e33|46x46|spiel laut -magisch
+Killerente|vogel|#ffd62b #e33 #ff7a1a|60x54|lebt tier feind waffe -magisch
+Laserkatze|tier.spitz+lang|#b88aff #ffe14d|64x50|lebt tier schuss strom fliegt -magisch
+Pizza Ufo/Fliegende Pizza|pizza.ganz|#ffd86a|170x60|essbar luft fahrzeug weltraum -magisch
+Bekiffte Kuh/Kiffende Kuh|tier.flecken+hoerner+schnauze+dick|#c8f0c0 #3a7a3a|124x84|lebt tier kifft reitbar -magisch
+Weedfee/Bong Fee|mensch.fluegel+lang|#5ad85a #3a8a3a #f0c8a8 #b8ff8a|30x54|lebt fliegt weed heilt
+Grüner Riese/Hanfriese|mensch.bart|#4aae4a #3a7a3a #9ad87a #3a8a3a|120x260|lebt weed schwer -magisch

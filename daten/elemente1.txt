@@ -1,0 +1,255 @@
+; Name/Synonym/...|form.option:Text|farben|BxH|eigenschaften      '#' setzt Vorgaben für die folgenden Zeilen
+; ---- CANNABIS ----
+#blatt|#3fae4a|56x56|weed brennbar pflanze rauch
+Hanfblatt/Cannabisblatt/Weedblatt/Grasblatt
+Hanfpflanze/Cannabispflanze/Weedpflanze/Cannabis/Marihuana/Hanf/Graspflanze/Ganja|pflanze.hanf||70x110
+Hanf im Topf/Homegrow/Stubenhanf|pflanze.hanf+topf||60x90
+Hanfbaum/Weedbaum/Mutterpflanze/Mutti|baum.kugeln|#3fae4a #6b7a3a|170x230|fest
+Hanfplantage/Weedplantage/Hanffeld/Plantage|pflanze.gras|#3fae4a|240x100
+Knolle/Weed/Bud/Blüte/Dope/Ott/Buds/Nug/Harz4/Kraut/Piece Weed|knolle|#6fbf4a|44x52
+Lila Haze/Purple Haze/Haze|knolle|#8a5ad0|44x52
+Amnesia Haze/Amnesia|knolle|#c6d84a|44x52
+Kush/OG Kush|knolle|#3f8f4f|44x52
+Lemon Haze/Lemon|knolle|#e8e04a|44x52
+Zuckerwatten Kush/Candy Kush|knolle|#ff9ad0|44x52
+Joint/Tüte/Dübel/Spliff/Jibbit/Lunte/Sportzigarette/Doobie/Ofen Joint/Keule Joint|joint.blatt|#fff8e6|58x22|weed brennbar rauch
+Blunt/Backwoods|joint.gerade+blatt|#7a4a2a #c98|64x22|weed brennbar rauch
+Riesenjoint/Kingsize Joint/Monsterjoint/Jahrhundertjoint|joint.blatt|#fff8e6|220x70|weed brennbar rauch fest
+Joint des Friedens/Friedenspfeife/Pfeife Joint|joint.pfeife|#8a5a2b|70x44|weed brennbar rauch liebe
+Bong/Wasserpfeife/Blubber/Bubatzbong|bong.blatt|#5fd0a0|46x80|weed rauch wasser zerbrechlich
+Goldene Bong/Goldbong|bong.blatt|#ffd23f #fff|50x88|weed rauch metall wasser geld
+Riesenbong/Monsterbong|bong.blatt|#b06aff|140x240|weed rauch wasser fest
+Eimerbong/Eimer rauchen|bong|#4ab8ff #aaa|60x74|weed rauch wasser
+Haschpfeife/Chillum/Purpfeife|joint.pfeife|#4a7a6a|56x36|weed rauch
+Vaporizer/Vape/Vapo|kasten.taste+blatt:|#2b2f45 #5ff|26x58|weed rauch technik strom
+Haschisch/Hasch/Shit/Haschplatte/Dope Platte/Schwarzer Afghane|kasten.flach+blatt|#5a3a22|52x40|weed brennbar rauch
+Edibles/Weedgummis/THC Gummibärchen/Haschgummis|bonbon.baer|#5fd35f|40x54|weed essbar
+Haschbrownie/Hasch Brownie/Spacebrownie/Weedbrownie|torte.stueck+blatt|#5a3018 #7a4526|56x48|weed essbar
+Haschkeks/Spacecookie/Space Cookie/Hanfkeks/Weedkeks|rund.punkte|#c98a4a #4a8a3a|44x44|weed essbar
+Hanfmuffin/Spacemuffin/Weedmuffin|torte.muffin+blatt|#7fcf6a #d9a05a|48x56|weed essbar
+Hanfkuchen/Spacecake/Haschkuchen/Weedkuchen|torte.stueck+blatt|#9be07a #e6c58a|66x54|weed essbar
+Hanftee/Weedtee|glas.tasse|#7fbf4a #fff|48x48|weed trinkbar -brennbar
+Hanfmilch/Bhang|flasche:HANF|#eef8e0 #5fbf5a|34x70|weed trinkbar -brennbar
+THC-Limo/Hanflimo/Weedlimo|flasche.dose:THC|#4fcf7a|36x58|weed trinkbar -brennbar
+Hanfbier/Weedbier|flasche:HANF|#5a8a3a #ffe14d|32x74|weed alkohol trinkbar -brennbar
+CBD-Öl/Hanföl/CBD|flasche:CBD|#7a4a1a #cfe|28x52|weed heilt trinkbar
+THC-Öl/Dab/Wax/Rosin/Shatter|flasche.kolben|#ffb52b|44x54|weed
+Weedtüte/Baggy/Tütchen/Tütchen Gras/Gramm|tuete.blatt|#eafff0|46x56|weed
+Weedsack/Kilo Weed/Sack Gras/Kilo Gras|sack.blatt|#c9b48a|80x86|weed schwer
+Weedkoffer|kasten.koffer+blatt|#3a3a4a #5f5|86x66|weed geld
+Weedglas/Einmachglas Weed|glas|#6fbf4a|42x54|weed zerbrechlich
+Grinder/Crusher/Kräutermühle|kasten.flach+blatt|#99a3b8|44x36|metall technik -weed
+Longpaper/Papers/Papes/Blättchen/Paper|kasten.flach+klein:PAPER|#e8b64a|54x34|brennbar -weed -rauch
+Filtertip/Tips/Aktivkohlefilter|kasten.flach+klein:TIPS|#444a5a|40x26|brennbar -weed -rauch
+Growbox/Growzelt/Grow Zelt/Growschrank|kasten.pflanz|#2a2a3a|110x160|weed licht technik
+Growlampe/Pflanzenlampe/Natriumdampflampe|moebel.lampe|#ff8af0|60x100|licht strom technik heiss -weed -rauch -brennbar
+Hanfsamen/Samen/Seeds|pille.rund|#a98a5a|26x18|samen -weed -rauch
+Dünger/Blumenerde/Guano|sack:DÜNGER|#8a6a3a|60x66|duenger -weed -rauch
+Hanfseil/Seil/Tau/Strick/Lasso|platte.seil|#c9a56a|110x26|brennbar -weed -rauch
+Hanfsocke/Weedsocken|kleid.socke|#5fbf5a #fff|40x46|weed kleidung
+Kiffer/Stoner/Dauerkiffer/Kiffkopf|mensch.lang+sonne|#5fae5a #6a5a4a #e9b489 #8a5a2b|44x96|lebt mensch kifft -weed -brennbar -rauch
+Dealer/Ticker/Dilla|mensch.kapuze+kappe+kette|#22242e #3a3f55 #d9a27a #111|44x96|lebt mensch geldgeil kifft -weed -brennbar -rauch
+Budtender|mensch.schuerze+bart|#3a7a4a #333 #e9b489 #5a3a22|44x96|lebt mensch kifft heilt -weed -brennbar -rauch
+Hippie|mensch.lang+bart+kette|#e88a3a #6a5ad0 #e9b489 #a9773a|46x98|lebt mensch kifft liebe -weed -brennbar -rauch
+Hanfmonster/Weedmonster/Buschmonster|monster.fell+lieb|#4fae4a|90x100|lebt weed brennbar -rauch
+Hanfdrache/Weeddrache|dino.fluegel+zacken+hoerner|#4fae4a #a8e07a|190x160|lebt weed fliegt reitbar heiss -brennbar
+Snackautomat/Fressflash Automat/Süßigkeitenautomat|kasten.schirm+knoepfe:SNACKS|#e2475f #ffe14d|80x140|essbar strom technik schwer fest -weed -rauch -brennbar
+Coffeeshop/Cannabis Club/Hanfladen/Headshop/Dispensary|haus.laden:COFFEESHOP|#4a7a5a #3fae4a|280x230|weed haus fest schwer
+Hanfflagge/Weedflagge|papier.flagge+blatt|#fff|70x90|brennbar -rauch
+Hanfkappe/Weedcap|kleid.kappe+blatt|#222|60x38|kleidung -weed -rauch
+Pilzkopf/Space Pilz/Zauberpilz/Magic Mushroom/Psilo/Psilocybin|pflanze.pilz+gesicht|#8a5ad0|48x54|trip essbar -weed -rauch
+Fliegenpilz|pflanze.pilz|#e2372e|48x54|trip gift essbar -weed -rauch
+Peyote/Meskalin|pflanze.kaktus|#6aa87a #f7a|40x44|trip essbar -weed -rauch
+LSD/Acid/Pappe/Trip/Löschpapier|papier:☺|#ffd0f0 #a3a|30x32|trip essbar -weed -rauch
+Ecstasy/Teile/Pille Ecstasy/MDMA|pille.rund+smile|#ff8ac0|34x26|trip tanz essbar -weed -rauch
+Koks/Kokain/Schnee Koks/Line|haufen|#ffffff|46x26|schub -weed -rauch -pflanze -brennbar
+Lachgas/Lachgaskartusche|flasche.spruehe:N₂O|#4a6ad8 #ccc|32x66|trip metall -weed -rauch -pflanze -brennbar
+Poppers|flasche:POP|#8a4a1a #ffe14d|24x40|schub brennbar -weed -rauch -pflanze
+Shisha/Hookah|bong|#d84a8a #ffd23f|60x120|rauch wasser zerbrechlich -weed -pflanze
+Zigarette/Kippe/Fluppe/Lulle|joint.gerade|#fff #e8a04a|50x14|brennbar rauch -weed -pflanze
+Zigarre/Stumpen|joint.gerade+band|#7a4a2a #5a3018|64x20|brennbar rauch -weed
+Schachtel Kippen/Zigarettenschachtel/Kippenschachtel|kasten.klein:KIPPEN|#e33 #fff|36x48|brennbar -weed -pflanze
+Tabak/Drehtabak|tuete:TABAK|#8a5a2b #fff #fff|54x44|brennbar rauch -weed
+Rauchwolke/Qualm/Rauch/Nebel/Hotbox|wetter.rauch|#dfe6ee|130x90|schwebt rauch -weed -brennbar -pflanze
+Weedwolke/Haschwolke|wetter.rauch|#b8f0b0|130x90|schwebt rauch weed -brennbar -pflanze
+; ---- FEUER, LICHT, ENERGIE ----
+#wetter.feuer|#ff7a1a #ffe14d|60x70|heiss licht
+Feuer/Flamme/Brand
+Lagerfeuer/Campfire||#ff7a1a #ffe14d|84x80
+Blaues Feuer||#3a7aff #aef0ff|60x70
+Inferno/Großbrand/Höllenfeuer||#e2372e #ffa03a|190x190|gefahr
+Feuerzeug/Clipper/Sturmfeuerzeug/Lighter|stiel.feuerzeug|#35c0d8|26x48|metall
+Streichholz/Zündholz/Streichhölzer|stiel.streich|#e33|16x46|brennbar
+Fackel|stiel.fackel|#ff7a1a|28x84|brennbar
+Kerze|stiel.kerze|#fff0c8|24x54
+Lötlampe/Bunsenbrenner/Brenner|pistole.wasser|#4a6ad8 #333 #ff9a2b|60x50|metall
+Lampe/Stehlampe/Leuchte|moebel.lampe|#ffd86a|56x110|licht strom technik -heiss
+Glühbirne/Birne Lampe/Glühlampe|rund.stiel|#fff0a0|32x40|licht zerbrechlich -heiss
+Lavalampe|flasche.kolben|#ff5aa8|34x70|licht deko -heiss
+Taschenlampe|stiel.lampe|#ffe98a #333|24x52|licht technik -heiss
+Laserpointer|stiel.lampe|#f33 #222|16x36|licht technik -heiss
+Scheinwerfer/Flutlicht/Strahler|moebel.lampe|#fffbe0|70x130|licht strom technik -heiss
+Discokugel/Diskokugel|rund.disko|#c8d0ea|60x60|licht schwebt tanz -heiss
+Lichterkette|platte.seil|#ffe14d|140x26|licht strom deko -heiss
+Laterne/Straßenlaterne|haus.turm+leucht|#445 #223|40x170|licht strom metall -heiss
+Leuchtturm|haus.turm+leucht|#fff #e33|120x300|licht haus fest schwer -heiss
+Feuerwerk/Rakete Silvester/Silvesterrakete/Silvester|rakete2|#e33 #ffd23f|26x86|brennbar explosiv -heiss
+Böller/Knaller/Polenböller/Kanonenschlag|bombe.dynamit|#d33|32x34|brennbar explosiv -heiss
+Wunderkerze|stiel.streich|#ffe98a|14x60
+Batterie/Akku|flasche.dose:+ −|#444 #ffb02b|28x50|strom technik metall -heiss -licht
+Steckdose|kasten.punkte|#fff #333|36x36|strom technik -heiss -licht
+Generator/Stromaggregat|kasten.flach+knoepfe|#e8b02a #333|96x70|strom technik schwer -heiss -licht
+Solaranlage/Solarpanel|kasten.flach+fenster|#2a4a9a #5a8ae8|110x60|strom technik -heiss -licht
+Atomkraftwerk/AKW/Reaktor|haus.iglu|#c8ccd8|240x200|strom explosiv haus gift schwer -heiss
+Windrad/Windkraftanlage|haus.windrad|#fff #e33|160x300|strom haus schwer -heiss -licht
+Blitz/Donnerkeil|wetter.blitz|#ffe14d|60x110|strom licht schwebt
+Teslaspule|moebel.lampe|#8ad|60x130|strom technik gefahr -heiss
+Sonne|wetter.sonne|#ffd23f #ff9a2b|150x150|schwebt
+Lava/Magma|tropfen.pfuetze|#ff5a1a|140x50|gefahr
+Vulkan|stein.vulkan|#7a4a3a|280x230|gefahr schwer
+; ---- WAFFEN ----
+#stiel.schwert|#d8e0ee #7a4a2a|32x92|waffe metall
+Schwert/Langschwert
+Katana/Samuraischwert||#eef4ff #c22|28x104
+Neonklinge/Energieklinge/Laserschwert|stiel.messer|#c8a0ff #2a5a4a|32x96|licht heiss
+Flammenschwert/Feuerschwert||#ff8a2a #5a2a1a|34x98|heiss licht
+Säbel/Degen/Rapier||#d8e0ee #ffd23f|22x92
+Dolch||#c8d0e0 #333|24x54
+Messer/Küchenmesser/Klinge|stiel.messer|#dfe6f2 #333|24x58
+Machete/Macheten/Butterfly|stiel.messer|#c8d0dc #5a3018|30x82
+Axt/Beil|stiel.axt|#b8c2d4|52x84|werkzeug
+Streitaxt/Doppelaxt/Kriegsaxt|stiel.axt+doppel|#a8b2c8|80x104
+Kettensäge/Motorsäge|pistole.lang|#ff7a1a #333|100x52|werkzeug technik
+Speer/Lanze|stiel.speer|#c8d0e0|28x130
+Dreizack|stiel.dreizack|#ffd23f #ffd23f|48x120
+Heugabel/Mistgabel|stiel.dreizack|#99a|44x110|werkzeug
+Sense|stiel.sense|#c8d0e0|80x120|werkzeug
+Morgenstern/Streitkolben|stiel.kopf+stachel|#889|50x96
+Baseballschläger/Schläger/Keule/Knüppel|stiel.keule|#c98b4a #c98b4a|26x90|-metall brennbar
+Nagelkeule|stiel.keule+stachel|#a9713c #a9713c|40x92
+Schlagring|papier.faust|#ffd23f|40x40
+Schlagstock/Gummiknüppel/Teleskopschlagstock|stiel|#223 #223|16x70|-metall
+Peitsche|stiel.peitsche|#5a3018|70x60|-metall
+Wurfstern/Shuriken|wetter.stern|#99a3b8|34x34|wurf
+Wurfmesser|stiel.messer|#dfe6f2 #222|18x44|wurf
+Bumerang|banane|#c98b4a|52x46|wurf -metall
+Bogen/Pfeil und Bogen|stiel.bogen|#99a #a9713c|62x82|schuss -metall
+Armbrust|stiel.bogen|#99a #5a3018|78x62|schuss
+Steinschleuder/Zwille/Schleuder|stiel.gabel|#a9713c|36x56|schuss -metall
+Pistole/Knarre/Waffe/Glock/Wumme/Handfeuerwaffe|pistole|#4a4f63 #2a2d3a|54x38|schuss
+Goldene Pistole/Goldknarre|pistole|#ffd23f #8a5a2b|54x38|schuss geld
+Revolver/Colt|pistole|#c0c8d8 #7a4a2a|58x40|schuss
+Schrotflinte/Pumpgun/Shotgun/Flinte|pistole.lang|#5a4a4a #8a5a2b|104x40|schuss
+Gewehr/Jagdgewehr/Büchse|pistole.lang|#445 #7a4a2a|108x38|schuss
+Scharfschützengewehr/Sniper|pistole.lang+zoom|#3a4a3a #223|124x44|schuss
+Maschinengewehr/MG/Sturmgewehr|pistole.lang+zoom|#334 #222|112x52|schuss salve
+Maschinenpistole/MP/Uzi|pistole.lang|#223 #111|74x44|schuss salve
+Tommygun/Gangsterknarre|pistole.lang+trommel|#445 #8a5a2b|104x52|schuss salve
+Minigun/Gatling|pistole.lang+trommel|#667 #334|136x66|schuss salve schwer
+Bazooka/Raketenwerfer/Panzerfaust/Mörser|pistole.werfer|#5a7a4a #333|116x44|schuss knall
+Granatwerfer|pistole.lang+trommel|#5a7a4a #222|100x54|schuss knall
+Flammenwerfer|pistole.wasser|#c33 #333 #ff9a2b|90x50|schuss heiss
+Laserpistole/Laser/Strahlenpistole/Blaster|pistole.laser|#d8e0f2 #445 #5ff|68x46|schuss strom
+Eiskanone/Eispistole/Freezer/Froststrahler|pistole.laser|#bff0ff #48c #fff|74x48|schuss eis
+Wasserpistole/Super Soaker/Wassergewehr|pistole.wasser|#ff8a2a #d33 #6cf|74x50|schuss wasser -waffe -metall
+Weedkanone/Haschkanone/Joint Kanone|pistole.wasser|#4fae4a #2a5a2a #cf8|80x52|schuss weed
+Liebeskanone/Herzkanone/Liebespistole|pistole.laser|#ff8ac0 #a35 #fff|68x46|schuss liebe -waffe
+Schrumpfstrahler/Schrumpfkanone|pistole.laser|#b06aff #324 #fd5|72x48|schuss schrumpf -waffe
+Vergrößerungsstrahler/Wachstumsstrahler|pistole.laser|#5fd35f #243 #fd5|72x48|schuss wachs -waffe
+Beamkanone/Teleportkanone|pistole.laser|#fff #223 #f93|76x50|schuss beam -waffe
+Taser/Elektroschocker|pistole|#ffe14d #222|44x34|schuss strom
+Betäubungspistole/Betäubungsgewehr|pistole.lang|#5a9a6a #333|92x38|schuss schlaf -waffe
+Kanone/Piratenkanone|pistole.kanone|#445|110x74|schuss knall schwer
+Konfettikanone|pistole.kanone|#ff5aa8|86x60|schuss tanz -waffe
+Harpune|stiel.speer|#889 #333|26x120|schuss
+Bombe/Cartoonbombe|bombe|#2b2540|60x66|explosiv brennbar -waffe
+Dynamit/TNT/Sprengstoff|bombe.dynamit||54x58|explosiv brennbar -waffe -metall
+C4/Plastiksprengstoff|kasten.flach+taste:C4|#e8dcb0 #333 #333|54x40|explosiv brennbar -waffe
+Granate/Handgranate|bombe.granate|#5a7a4a|38x46|explosiv wurf -waffe
+Rauchbombe|flasche.dose:RAUCH|#889|30x44|rauch wurf -waffe
+Molotowcocktail/Molotow/Brandbombe|flasche:FEUER|#7ab85a #ff7a1a|28x70|explosiv heiss wurf -waffe -metall
+Atombombe/Nuke/Bombe Atom|bombe.atom|#6a7a6a|140x70|explosiv brennbar mega schwer -waffe
+Wasserstoffbombe|bombe.atom|#4a6ad8|150x76|explosiv brennbar mega schwer -waffe
+Weedbombe/Haschbombe/Kifferbombe|bombe|#3a8a4a|60x66|explosiv brennbar weed -waffe
+Stinkbombe/Furzbombe|flasche.kolben|#9ac83a|34x40|gift wurf -waffe -metall
+Wasserbombe|rund.stiel|#5ab8ff|34x38|wasser wurf -waffe -metall
+Mine/Landmine|bombe.mine|#5a6a4a|60x26|explosiv druck -waffe
+Pfefferspray|flasche.spruehe:CS|#d33 #222|24x50|schuss gift
+Bärenfalle/Mausefalle/Falle|falle|#889|64x30|gefahr
+Ritterschild/Schild Ritter/Schutzschild|wappen|#8a9ab8|56x64|-waffe schutz
+Rüstung/Ritterrüstung|kleid.weste|#a8b2c8 #7a849a|60x70|-waffe kleidung schutz
+Schutzweste/Kugelsichere Weste/Kevlarweste|kleid.weste|#2a2f3a #444|56x62|-waffe -metall kleidung schutz
+; ---- WERKZEUG UND KRAM ----
+#stiel.hammer|#8a94a8 #a9713c|46x70|werkzeug metall
+Hammer
+Vorschlaghammer/Donnerhammer||#667 #7a4a2a|76x100|waffe
+Säge/Handsäge|stiel.saege|#cfd6e4 #d8703a|50x70
+Schaufel/Spaten|stiel.schaufel|#99a3b8|36x92
+Spitzhacke/Hacke/Pickel Werkzeug|stiel.hacke|#889|80x88|waffe
+Harke/Rechen|stiel.gabel|#99a|44x100
+Brechstange/Brecheisen|stiel.schluessel|#c33|24x74|schluessel waffe
+Schraubenzieher/Schraubendreher|stiel.streich|#d33 #ccd|16x54
+Schraubenschlüssel/Maulschlüssel|stiel.zange|#99a #99a|30x64
+Zange|stiel.zange|#e2475f #99a|40x64
+Bolzenschneider|stiel.zange|#d33 #667|48x92|schluessel
+Schere|stiel.schere|#cfd6e4 #e2475f|40x62
+Nagel|stiel.nagel|#99a|12x34
+Schraube|stiel.schraube|#99a|18x34
+Bohrmaschine/Bohrer/Akkuschrauber|pistole|#ff9a2b #333|62x52|technik strom
+Presslufthammer|stiel.schraube|#ffb02b|44x110|technik schwer
+Schlüssel|stiel.schluessel|#ffd23f|24x52|schluessel
+Generalschlüssel/Goldener Schlüssel|stiel.schluessel|#ffd23f|34x70|schluessel geld
+Dietrich|stiel.schluessel|#889|18x44|schluessel
+Schlüsselkarte/Keycard|papier.karte:KEY|#4a6ad8 #fff|34x50|schluessel technik -metall
+Vorhängeschloss/Schloss Vorhänge|kasten.griff|#d8a83a|40x48|schwer
+Eimer|eimer|#5a8ad8|44x44|-metall
+Besen|stiel.besen|#e0b45a|36x92|-metall brennbar
+Wischmopp/Mopp|stiel.besen|#dfe6f2|38x96|-metall wasser
+Staubsauger|kasten.flach+griff|#d33 #222|80x56|technik strom sog
+Pinsel|stiel.pinsel|#4ab8ff|20x62|-metall farbe
+Farbeimer/Farbe|flasche.dose:FARBE|#e2475f|46x50|farbe
+Sprühdose/Graffitidose/Spraydose|flasche.spruehe:SPRAY|#e24fa0 #ccc|28x58|farbe brennbar
+Kleber/Klebstoff/Sekundenkleber|flasche.spruehe|#ffd23f #e33|24x52|kleb -metall
+Klebeband/Panzertape/Gaffa|papier.rolle|#8a94a8|46x40|kleb -metall
+Magnet/Hufeisenmagnet|bogenform.magnet|#e33 #ccd|50x54|magnet
+Lupe|stiel.kellebrett|#cfefff|40x66|-metall
+Fernglas|kleid.brille|#334|54x36|technik
+Fernrohr/Teleskop|fernrohr|#c9973a #333|76x26|technik -rauch
+Mikroskop|stiel.zange|#dde #445|44x64|technik
+Kompass|uhr|#c9973a|40x44
+Kette/Eisenkette|platte.seil|#889|110x24
+Handschellen|kleid.brille|#c8d0e0 #99a|58x28|kleb
+Anker|anker|#556 #556|74x90|schwer
+Angel/Angelrute|stiel.angel|#a9713c #a9713c|100x92|-metall
+Fischernetz/Netz|kasten.gitter|#dfe6f2 #99a|80x70|kleb -metall
+Leiter|platte.leiter|#c98b4a|60x240|leiter fest -metall
+Strickleiter|platte.leiter|#c9a56a|50x260|leiter -metall
+Riesenleiter|platte.leiter|#c98b4a|76x460|leiter fest -metall
+Feuerlöscher|flasche.spruehe:112|#e2372e #222|40x78|schuss wasser
+Gartenschlauch/Wasserschlauch|platte.seil|#4fae4a|110x34|schuss wasser -metall
+Gießkanne|glas.tasse|#6cf #4a9a5a|58x50|wasser -metall
+Hydrant|flasche.fass|#e2372e|46x72|wasser schwer
+Regenschirm/Schirm|stiel.schirm|#a06bff|90x86|schirm -metall
+Sonnenschirm|stiel.schirm|#ffb02b #fff|150x150|schirm schatten fest -metall
+Fallschirm|flieger.fallschirm|#ff8a3a #4a6ad8|90x110|schirm -metall
+Schraubstock/Amboss|haus.pyramide|#556|84x50|schwer waffe
+Zahnrad|zahnrad|#99a #556|46x46
+Feder/Sprungfeder|stiel.schraube|#99a|36x50|feder
+Trampolin|platte.trampolin|#4a6ad8|150x56|feder -werkzeug
+Hüpfburg|haus.schloss|#ff8ac0 #ffd23f|230x190|feder -metall
+Klopapier/Toilettenpapier/Klorolle|papier.rolle|#fff|42x40|brennbar -metall
+Taschentuch/Tempo|papier|#fff #dde|40x34|brennbar -metall
+Seife|kasten.flach+rund|#ff9ad0|40x28|wasser -metall
+Zahnbürste|stiel.pinsel|#fff #4ab8ff|14x52|-metall
+Kamm/Bürste/Haarbürste|stiel.gabel|#333 #333|24x50|-metall
+Föhn/Haartrockner|pistole|#ff5aa8 #333|50x46|technik strom wind
+Rasierer/Rasierapparat|kasten.taste|#334|26x50|technik
+Nadel/Stecknadel|stiel.nagel|#dfe6f2|8x32
+Spritze|spritze|#7fe3a0|50x50|heilt -metall
+Müll/Abfall/Müllsack/Müllbeutel|moebel.sack|#2a2f3a|64x60|brennbar stinkt -metall
+Mülltonne/Mülleimer/Tonne|kasten.sparren|#4a6a5a|56x80|stinkt
+Kacke/Scheiße/Haufen/Kot/Kackhaufen/Poop|haufen.kacke+lieb|#8a5a2b|50x44|stinkt duenger -metall
+Hundehaufen/Hundekacke|haufen.kacke|#6a4a22|34x26|stinkt -metall
+Goldene Kacke|haufen.kacke+lieb|#ffd23f|50x44|stinkt geld
+Kotze/Erbrochenes|tropfen.pfuetze|#b8c84a|70x20|stinkt -metall
+Furz/Pups|wetter.rauch|#c8d86a|70x50|stinkt schwebt gift -metall

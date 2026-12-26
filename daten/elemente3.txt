@@ -1,0 +1,232 @@
+; ---- FAHRZEUGE ----
+#auto|#4a8ad8|170x76|fahrzeug metall fest schwer
+Auto/Wagen/Karre/PKW/Kombi
+Sportwagen/Ferrari/Lambo/Lamborghini/Porsche/Bolide|auto.sport|#e2372e|180x62|schnell
+Benz/Mercedes/AMG/S Klasse||#22242e|184x74|schnell
+BMW/Audi/Golf/Golf GTI||#e8ecf4|172x72|schnell
+Limousine/Stretchlimo||#15151f|270x74|geld
+Goldenes Auto/Goldkarre|auto.sport|#ffd23f|180x62|schnell geld
+Taxi|auto.schild:TAXI|#ffe14d
+Polizeiauto/Streifenwagen|auto.blau|#e8f0ff #2a5ad8||polizei schnell
+Krankenwagen/Rettungswagen|auto.lkw+blau+kreuz|#fff #a9e8ff #fff|190x100|heilt schnell
+Feuerwehrauto/Löschfahrzeug|auto.lkw+blau+leiter|#e2372e #a9e8ff #e2372e|210x106|wasser
+Leichenwagen||#22202e|190x78|gruselig
+Bus/Reisebus|auto.bus|#e2a02a|240x110
+Partybus|auto.bus|#a03ae8 #ffe14d #f5a|240x110|tanz musik
+Hippiebus/Bulli/Camper/Wohnmobil|auto.bus|#ff9a5a #a9e8ff #fff|180x100|weed
+LKW/Laster/Lastwagen/Truck|auto.lkw|#3a9a5a|240x116
+Weedlaster/Hanflaster|auto.lkw|#3fae4a #a9e8ff #3fae4a|240x116|weed
+Eiswagen|auto.lkw|#ff9ad0 #a9e8ff #fff4dc|190x104|essbar eis
+Dönerwagen/Imbisswagen/Foodtruck|auto.lkw|#e2372e #a9e8ff #ffd23f|200x108|essbar
+Müllwagen/Müllauto|auto.lkw|#ff8a1a #a9e8ff #5a7a5a|220x112|stinkt
+Betonmischer|auto.lkw|#e2a02a #a9e8ff #c8ccd8|210x112
+Monstertruck||#7a3ae8|210x130|waffe
+Panzer/Kampfpanzer/Leo|auto.panzer|#5a7a4a|210x100|schuss knall waffe
+Traktor/Trecker|auto.traktor|#3a9a3a|130x100
+Bagger|auto.bagger|#ffb82b|190x120|werkzeug
+Mähdrescher|auto.traktor|#e2472a|190x130|waffe
+Quad/Buggy/Gokart/Kart|auto.sport|#5ad84a|100x46|schnell
+Rennwagen/Formel 1/Rennauto|auto.sport|#e2372e #222|190x52|schnell
+Zeitmaschine|kasten.kabine+taste|#8a5ad0 #5ff|90x130|schnell strom magisch
+Elektroauto/Tesla|auto|#f4f6ff|172x68|strom schnell
+Einkaufswagen|wagen.korb|#c8d0e0 #889|70x70|-schwer
+Motorrad/Bike/Maschine/Harley|zweirad|#22242e|130x78|schnell -fest
+Roller/Vespa/Moped/Mofa|zweirad|#ff8a8a|104x74|-fest
+E-Scooter/Elektroroller/Tretroller|zweirad.tret+klein|#5ad8a0 #334|74x80|strom -fest -schwer
+Fahrrad/Rad/Drahtesel/BMX|zweirad.rad|#e2475f|110x72|-fest -schwer
+Skateboard/Longboard|zweirad.brett+klein|#ff5aa8|84x30|-fest -schwer -metall
+Hoverboard/Schwebebrett|zweirad.brett+klein|#5ff #fff|84x28|luft strom -fest -schwer
+Rollstuhl|rollstuhl|#3a6ad8 #334|70x84|-fest -schwer
+Rollator|zweirad.tret+klein|#889 #aab|56x78|-fest -schwer
+Segway|zweirad.tret|#334 #889|60x92|strom -fest -schwer
+Schlitten/Rodel|zweirad.brett+klein|#c8602a|100x36|brennbar -fest -schwer -metall
+Rentierschlitten|zweirad.brett|#e2372e|170x60|luft magisch -schwer -metall
+Zug/Lokomotive/Dampflok/Lok|zug|#e2372e #33333f|260x130|heiss
+U-Bahn/S-Bahn/Straßenbahn/ICE|auto.bus|#ffe14d #a9e8ff #222|280x100|schnell strom
+Flugzeug/Flieger/Jumbo|flieger|#f0f4ff|260x100|luft schnell
+Privatjet/Jet|flieger.jet|#fff #ffd23f|220x80|luft schnell geld
+Kampfjet/Düsenjäger|flieger.jet|#6a7a8a|220x74|luft schnell schuss waffe
+Doppeldecker/Propellerflugzeug|flieger.propeller|#e2372e|170x80|luft
+Hubschrauber/Helikopter/Heli|flieger.heli|#3a8a5a|190x110|luft
+Polizeihubschrauber|flieger.heli|#2a5ad8 #fff|190x110|luft polizei
+Rakete/Raumschiff/Spaceshuttle/Mondrakete|flieger.rakete|#f0f4ff #e2372e|100x210|luft schnell heiss weltraum
+Ufo/Fliegende Untertasse|flieger.ufo|#a8b2d8 #8affc8|190x86|luft schnell licht weltraum
+Weltraumstation/Raumstation|flieger.ufo|#c8d0e0 #5ab8ff|280x130|luft weltraum
+Satellit|flieger.drohne|#c8d0e0|120x60|schwebt strom technik weltraum -fahrzeug
+Heißluftballon/Ballon Heißluft|flieger.ballon|#ff7a4a #ffe14d|150x230|luft -metall
+Zeppelin/Luftschiff|fisch.dick|#c8ccd8 #889|280x100|luft
+Weedballon/Hanfballon|flieger.ballon|#3fae4a #cfe88a|150x230|luft weed -metall
+Drohne|flieger.drohne|#3a3f55|70x40|fliegt technik strom -fahrzeug -schwer -fest
+Fliegender Teppich/Teppich fliegend|flieger.teppich|#a03a8a #ffd23f|170x40|luft magisch brennbar -schwer -metall
+Jetpack/Raketenrucksack|kleid.rucksack|#c8d0e0 #ff7a1a|54x60|luft schnell -schwer -fest
+Gleitschirm/Drachenflieger|flieger.fallschirm|#5ad8e8 #333|150x130|luft -schwer -metall
+Papierflieger|flieger.jet|#fff #dde|50x26|fliegt brennbar -fahrzeug -schwer -metall -fest
+Flugdrachen/Lenkdrachen|flieger.drachen|#ff5aa8 #ffe14d|60x90|fliegt spiel -fahrzeug -schwer -metall -fest
+Boot/Ruderboot/Schlauchboot|boot|#ff9a3b #fff|150x60|boot -metall
+Kanu/Kajak|boot.kanu|#c8602a #ffd23f|150x46|boot -metall
+Segelboot/Segelschiff|boot.segel|#a9713c #fff|170x190|boot -metall
+Yacht/Luxusyacht/Motorboot|boot.yacht|#fff #3a6ad8|260x130|boot geld schnell
+Piratenschiff|boot.segel+pirat|#6a3f22 #2a2438|270x230|boot schuss -metall
+Kreuzfahrtschiff/Schiff/Dampfer/Titanic|boot.dampf|#2a2f4a #fff #ff8a1a|290x150|boot
+Uboot/Unterseeboot/U Boot|boot.uboot|#ffd23f|190x96|boot schwimmt
+Jetski/Wasserski|zweirad.brett|#5ad8e8|110x50|boot schnell
+Surfbrett/Stand Up Paddle|zweirad.brett+klein|#ffe14d|120x24|boot -schwer -metall
+Floß|platte.gleis|#a9713c|170x40|boot brennbar -metall
+Luftmatratze|platte|#5ab8ff #fff|130x30|boot -schwer -metall
+Reifen/Autoreifen|rund.kern|#2a2838|54x54|feder -fahrzeug -metall -fest -schwer
+Motor|kasten.knoepfe|#889 #556|64x56|technik -fahrzeug -fest
+Benzinkanister/Benzin/Kanister/Sprit|kasten.kreuz|#e2372e|46x56|brennbar explosiv -fahrzeug -fest -schwer
+Tankstelle/Zapfsäule|haus.laden:TANKE|#e8ecf4 #e2372e|260x170|explosiv haus -fahrzeug
+Ampel|flasche.dose:●●●|#22242e #5a3|30x110|licht strom -fahrzeug -fest -schwer
+; ---- ESSEN ----
+#teller|#e8a03a|64x40|essbar
+Essen/Mahlzeit/Gericht|teller.dampf
+Döner/Döner Kebab/Kebab/Dürüm|burger.doener|#e8b86a|56x64
+Dönerspieß|spiess|#a85a2a #c8783a|60x130
+Lahmacun|pizza.ganz|#d8703a|76x46
+Falafel|rund.punkte|#b87a3a|34x34
+Pizza/Salamipizza/Pizzastück|pizza|#ffd86a|62x64
+Ganze Pizza/Familienpizza/Tiefkühlpizza|pizza.ganz|#ffd86a|104x58
+Burger/Hamburger/Cheeseburger/Whopper|burger|#e0984a|66x60
+Riesenburger|burger|#e0984a|180x160|fest
+Pommes/Fritten/Pommes Schranke|pommes|#e2372e|46x58
+Hotdog/Hot Dog|burger.wurst|#e8b06a|78x40
+Currywurst|burger.wurst|#fff|80x40
+Wurst/Bratwurst/Bockwurst/Würstchen|fleisch.wurst|#b8502a|70x36|fleisch
+Salami|fleisch.wurst|#a02a3a|70x36|fleisch
+Steak/Fleisch/Schnitzel/Kotelett|fleisch.steak|#c8483a|64x48|fleisch
+Hähnchenkeule/Chicken Wings/Hähnchen/Keule Hähnchen/Brathähnchen|fleisch|#c8783a|54x54|fleisch
+Nuggets/Chicken Nuggets|rund.punkte|#d8943a|36x32|fleisch
+Speck/Bacon/Schinken|fleisch.steak|#e8707a|58x34|fleisch
+Hackfleisch/Mett/Mettbrötchen/Mettigel|teller.reis|#e8707a|60x46|fleisch
+Taco/Burrito/Wrap|burger.taco|#f0c04a|62x46
+Nachos/Tortillachips|nacho|#ffc23a|40x42
+Chips/Kartoffelchips/Chipstüte|tuete:CHIPS|#ffc62b #e33 #e33|50x64
+Erdnussflips/Flips|tuete:FLIPS|#e8a03a #fff #fff|50x64
+Popcorn|pommes|#e2475f|50x64
+Sushi/Maki|rund.kern|#22303f #fff|38x34
+Nudeln/Spaghetti/Pasta/Bolognese|teller.nudel|#ffd86a|76x44
+Ramen/Nudelsuppe/Instantnudeln|teller.nudel+dampf|#ffc24a #e2475f|76x60
+Lasagne/Auflauf|torte.stueck|#e2703a #ffd86a|66x48
+Kartoffelpüree/Kartoffelbrei|teller.reis|#ffe8a0|68x46
+Reis|teller.reis|#fff #4a6ad8|64x46
+Curry|teller.dampf|#e8a02a|68x54
+Suppe/Eintopf/Gulasch|teller.dampf|#c8602a|68x54|heissgetraenk
+Salat|teller.reis|#6ac84a|66x46|vegan
+Knödel/Kloß|rund|#f0e0b0|34x34
+Maultaschen/Ravioli|teller.nudel|#f0d8a0|70x42
+Spätzle/Käsespätzle|teller.nudel|#ffd04a|72x44
+Brot/Toast/Toastbrot|brot|#d8944a|52x50|vegan
+Brötchen/Semmel/Schrippe|brot.lang|#e0a04a|50x34|vegan
+Baguette|brot.lang|#d8944a|110x28|vegan
+Brezel/Laugenbrezel|brot.breze|#a8602a|64x54|vegan
+Käsebrot/Stulle/Sandwich/Butterbrot|brot|#d8944a #ffd23f|52x50
+Nutellabrot/Schokobrot|brot|#d8944a #5a3018|52x50
+Fischbrötchen|burger.wurst|#e0a04a|72x40
+Käse|kaese|#ffd23f|60x44
+Ei/Hühnerei|ei|#fff0dc|28x36
+Spiegelei|ei.spiegel|#fff|58x34
+Osterei|ei|#ff8ad0 #ffe14d|30x38
+Pfannkuchen/Pancakes/Crêpe|teller|#e8b04a|70x34
+Waffel|kasten.gitter|#e0a04a #b87a2a|50x46
+Müsli/Cornflakes|teller.reis|#ffb82b #4ab8ff|58x44
+Butter|kasten.flach|#ffe88a|48x34
+Ketchup|flasche:KETCHUP|#e2372e #fff|30x66
+Mayo/Mayonnaise|flasche:MAYO|#fff8dc #3a6ad8|30x66
+Scharfe Soße/Sriracha/Tabasco|flasche:HOT|#e2372e #5a3|26x66|scharf
+Senf|flasche:SENF|#ffd23f #fff|28x58
+Zucker|sack:ZUCKER|#fff|48x52|schub
+Salz|flasche.dose:SALZ|#f4f6ff #4a6ad8|28x40
+Mehl|sack:MEHL|#f4ecd8|52x58|brennbar
+Schokolade/Schoki/Tafel Schokolade|kasten.knoepfe|#7a4022 #5a2c14|48x58|suess
+Keks/Cookie/Plätzchen|rund.punkte|#d89a4a #5a3018|40x40|suess
+Donut/Krapfen Donut|rund.kern+punkte|#ff8ac8 #fff|50x50|suess
+Berliner/Krapfen|rund.halb|#d8944a #e8b86a|46x40|suess
+Kuchen/Kuchenstück|torte.stueck|#ff9ac0 #ffe8b0|58x50|suess
+Torte/Geburtstagstorte/Geburtstagskuchen|torte|#ff8ac0 #fff0d8|92x80|suess
+Muffin/Cupcake|torte.muffin|#ff9ad8 #d8944a|44x52|suess
+Eis/Eistüte/Eiscreme/Softeis|eis|#ff9ac8 #fff0c0 #8a4a2a|46x72|suess kalt
+Eis am Stiel|eis.stiel|#ff5a7a #ffb03a|30x64|suess kalt
+Lolli/Lutscher|bonbon.lolli|#ff5aa8 #fff|34x66|suess
+Bonbon/Süßigkeit/Süßigkeiten|bonbon|#5ad8a0 #ffe14d|44x28|suess
+Gummibärchen/Gummibär|bonbon.baer|#e2475f|34x46|suess
+Kaugummi|kasten.flach|#ff8ad8|40x22|suess kleb
+Zuckerwatte|baum|#ffb0e0 #fff|50x76|suess
+Honig|glas|#ffb02b|38x42|suess kleb
+Marmelade|glas|#e2375a|38x42|suess
+Pudding|torte.muffin|#7a4022 #ffe08a|44x40|suess
+Schokoriegel/Riegel|bonbon|#8a4a22 #ffd23f|60x26|suess schub
+Apfel|rund.stiel|#e2372e|36x40|vegan obst
+Birne|birne|#b8d84a|32x46|vegan obst
+Banane|banane|#ffe14d|48x44|vegan obst rutsch
+Bananenschale|banane|#e8c83a|44x24|rutsch -essbar
+Orange/Apfelsine/Mandarine|rund.punkte+stiel|#ff9a2b|36x38|vegan obst
+Zitrone/Limette|rund.lang|#ffe84a|38x30|vegan obst
+Erdbeere|herz|#e2375a|32x36|vegan obst
+Kirsche|rund.stiel|#c8183a|28x34|vegan obst
+Weintrauben/Trauben|beeren|#8a4ac8|44x50|vegan obst
+Blaubeere/Beeren/Himbeere|beeren|#4a5ad8|38x40|vegan obst
+Ananas|rund.schopf+punkte|#ffc23a #a8702a|44x60|vegan obst stachel
+Wassermelone/Melone|rund.streifen|#4fae4a #2a6a2a|64x60|vegan obst
+Mango/Pfirsich|rund.stiel|#ff9a5a|36x38|vegan obst
+Kokosnuss|rund.punkte|#7a4a2a #3a2014|38x38|vegan obst
+Kiwi|rund.kern|#8a6a3a|34x34|vegan obst
+Avocado|rund.kern+halb|#5a8a3a #cfe88a|38x46|vegan
+Tomate|rund.stiel|#f0402a|34x36|vegan wurf
+Kartoffel|rund.punkte+lang|#c89a5a|42x36|vegan
+Karotte/Möhre|moehre|#ff8a2a|30x60|vegan
+Gurke|fleisch.wurst|#4a9a3a|66x34|vegan
+Aubergine|moehre|#6a3a8a|36x62|vegan
+Peperoni/Chili/Chilischote|moehre|#e2372e|24x54|vegan scharf
+Paprika|rund.stiel|#ffb82b|38x42|vegan
+Brokkoli|baum|#4a9a3a #8ac85a|42x50|vegan
+Mais/Maiskolben|moehre|#ffd23f|28x60|vegan
+Kürbis|rund.stiel+streifen|#ff8a2a|64x56|vegan
+Halloweenkürbis/Kürbisfratze|rund.stiel+boese|#ff8a2a|66x58|licht gruselig -essbar
+Zwiebel/Knoblauch|rund.stiel|#e8c8a0|34x38|vegan vampirschutz
+Pilz/Champignon|pflanze.pilz|#c89a6a|34x38|vegan
+Nuss/Erdnuss/Haselnuss/Walnuss|ei|#b87a3a|22x28|vegan
+Hundefutter/Hundeknochen/Leckerli|schaedel.knochen|#f4ecd8|52x34|fleisch
+Katzenfutter|flasche.dose:MIAU|#8a5ad0|38x34|fleisch
+Astronautennahrung|tuete:SPACE|#c8d0e0 #4a6ad8 #223|42x50|weltraum
+Gift/Rattengift|flasche.kolben|#7ae84a|40x50|gift -essbar trinkbar
+; ---- TRINKEN ----
+#flasche:|#6ac8ff|32x70|trinkbar
+Bier/Bierflasche/Pils/Weizen/Helles/Gerstensaft|flasche:BIER|#8a5220 #ffe14d||alkohol
+Maß/Bierkrug/Maß Bier/Halbe|glas.krug+schaum|#ffb82b|62x66|alkohol
+Bierfass/Fass|flasche.fass:BIER|#a9713c|86x92|alkohol schwer fest
+Bierkasten/Kasten Bier/Kiste Bier|kasten.gitter|#e2372e #ffd23f|84x60|alkohol schwer fest
+Wodka/Vodka|flasche:WODKA|#e8f4ff #e2372e||alkohol brennbar
+Whisky/Whiskey/Bourbon|flasche:WHISKY|#c8702a #222||alkohol brennbar
+Rum|flasche:RUM|#7a3a1a #ffd23f||alkohol brennbar
+Gin|flasche:GIN|#8ae0d8 #fff||alkohol brennbar
+Tequila|flasche:TEQUILA|#ffd86a #5a3||alkohol brennbar
+Kräuterlikör/Jägi/Kräuterschnaps|flasche:KRÄUTER|#2f5a2a #ff9a2b||alkohol
+Schnaps/Korn/Shot/Kurzer/Pfeffi|glas|#d8f8e0|26x32|alkohol brennbar
+Absinth|flasche:ABSINTH|#6ae83a #222||alkohol trip brennbar
+Wein/Rotwein/Weinflasche|flasche:WEIN|#6a1a3a #f4e8d0|34x82|alkohol
+Weinglas|glas.stiel|#a01a3a|34x62|alkohol zerbrechlich
+Weißwein|glas.stiel|#f4e88a|34x62|alkohol
+Sekt/Champagner/Prosecco/Schampus|flasche:SEKT|#3a5a3a #ffd23f|36x84|alkohol geld
+Cocktail/Mojito/Longdrink/Margarita/Caipirinha|glas.stiel+cocktail|#ff7a5a|58x70|alkohol
+Lean/Hustensaft/Codein|glas.halm|#a05ae8|38x54|rausch
+Cola/Koffeinbrause|flasche.dose:COLA|#a01a1a #fff|34x54|schub
+Energydrink/Energy|flasche.dose:ENERGY|#2a4ad8 #ffe14d|32x62|schub
+Limo/Limonade/Fanta/Sprite|glas.halm|#ffb82b|40x56
+Eistee/Capri|kasten.klein:EISTEE|#ffb03a #fff|38x58
+Wasser/Wasserflasche/Mineralwasser|flasche:H₂O|#8ad8ff #fff||wasser
+Saft/Orangensaft/Apfelsaft/Multivitaminsaft|glas.halm|#ff9a2b|40x56|obst
+Milch/Milchflasche|flasche:MILCH|#fff #4a8ad8
+Kakao/Heiße Schokolade|glas.tasse|#7a4022 #ff9ac0|48x48|suess heissgetraenk
+Kaffee/Espresso/Cappuccino|glas.tasse|#4a2412 #fff|46x46|schub heissgetraenk
+Tee/Kamillentee|glas.tasse|#c8843a #8ad8b8|46x46|heissgetraenk
+Mate/Club Mate|flasche:MATE|#c88a2a #ffd23f||schub
+Milchshake/Shake/Smoothie|glas.halm+schaum|#ffa0c8|42x64|suess
+Proteinshake/Eiweißshake|flasche.dose:PRO|#22242e #5ad8a0|36x60|stark
+Zaubertrank/Trank/Elixier|flasche.kolben|#c84ae8|46x58|magisch
+Heiltrank/Medizin/Lebenstrank|flasche.kolben|#ff4a6a|44x56|heilt
+Liebestrank|flasche.kolben|#ff8ad0|44x56|liebe
+Schlaftrank/Schlafmittel|flasche.kolben|#4a5ad8|44x56|schlaf
+Schrumpftrank|flasche.kolben|#ffb02b|40x50|schrumpf
+Wachstumstrank/Riesentrank|flasche.kolben|#5ad84a|52x64|wachs
+Säure/Batteriesäure|flasche.kolben|#d8f03a|46x56|gift gefahr -trinkbar

@@ -1,0 +1,267 @@
+; ---- MÖBEL, HAUS, TECHNIK ----
+#moebel|#e2705a #8a5a2b|56x80|brennbar sitz
+Stuhl
+Hocker/Barhocker|moebel.hocker||44x62
+Sessel/Gamingstuhl/Ohrensessel|moebel.sofa|#8a5ad0|96x78|fest
+Sofa/Couch/Kautsch|moebel.sofa|#e2705a|170x80|fest
+Sitzsack|moebel.sack|#ff9a3b|90x70|feder
+Bett/Doppelbett|moebel.bett|#4a8ad8|170x84|fest schlafplatz
+Hängematte|platte.seil|#5ad8a0|170x50|schlafplatz
+Matratze|platte|#f0f4ff|150x36|feder schlafplatz
+Liegestuhl/Strandliege/Sonnenliege|moebel.liege|#ffb03a|130x66|schlafplatz
+Thron|moebel.thron|#ffd23f #c8243a|90x130|geld metall -brennbar
+Klo/Toilette/WC/Scheißhaus|moebel.klo|#fff #dfe6f2|66x70|wasser -brennbar
+Goldenes Klo|moebel.klo|#ffd23f #ffb82b|66x70|geld wasser -brennbar
+Badewanne/Wanne/Whirlpool/Jacuzzi|moebel.wanne|#fff|150x70|wasser -brennbar
+Dusche|kasten.kabine|#c8d8e8|70x140|wasser -brennbar -sitz
+Waschbecken|moebel.wanne|#f0f4ff|64x50|wasser -brennbar -sitz
+Bank/Parkbank|moebel.sofa|#a9713c|130x64|fest
+Tisch/Esstisch/Schreibtisch|moebel.tisch|#c98b4a #a9713c|130x64|fest -sitz
+Billardtisch|moebel.tisch|#2a9a5a #7a4a22|170x68|fest spiel -sitz
+Tischtennisplatte/Beerpong Tisch|moebel.tisch|#3a6ad8 #889|170x64|fest spiel -sitz
+Regal/Bücherregal/Schrankwand|moebel.regal||110x150|fest -sitz
+Schrank/Kleiderschrank/Spind|kasten.tuer|#a9713c #6a4422|100x160|fest -sitz
+Kommode|kasten.sparren+punkte|#c98b4a #7a4a22|90x76|fest -sitz
+Kühlschrank|kasten.tuer|#e8f0fa #889|76x140|essbar kalt metall technik fest schwer -brennbar -sitz
+Minibar|kasten.tuer|#33333f #889|60x70|alkohol trinkbar technik fest -brennbar -sitz
+Herd/Ofen/Backofen|kasten.herd|#e8ecf4 #ff8a3a|76x80|heiss technik metall fest -brennbar -sitz
+Mikrowelle|kasten.flach+schirm+taste|#dde2ee #ffb03a|80x54|heiss technik strom -brennbar -sitz
+Grill/Holzkohlegrill|moebel.tisch|#d33 #333|84x74|heiss metall -brennbar -sitz
+Waschmaschine/Trockner|kasten.trommel|#f0f4ff #4a8ad8|76x82|wasser technik fest schwer -brennbar -sitz
+Spülmaschine|kasten.tuer|#dfe6f2 #889|72x80|wasser technik fest -brennbar -sitz
+Toaster|kasten.flach+knoepfe|#c8d0e0 #556|52x44|heiss technik strom metall -brennbar -sitz
+Mixer|flasche.kolben|#ff8a8a|40x64|technik strom -brennbar -sitz
+Wasserkocher|glas.tasse|#6cf #c8d0e0|48x52|wasser technik strom -brennbar -sitz
+Kaffeemaschine|kasten.schirm+taste|#33333f #8a4a22|60x72|schub trinkbar technik -brennbar -sitz
+Pfanne/Bratpfanne|stiel.kellebrett|#33333f #22202e|46x80|waffe metall -brennbar -sitz
+Topf/Kochtopf|eimer.topf|#99a3b8|56x46|metall -brennbar -sitz
+Löffel|stiel.loeffel|#c8d0e0 #c8d0e0|16x52|metall -brennbar -sitz
+Gabel|stiel.gabel|#c8d0e0 #c8d0e0|18x52|metall -brennbar -sitz
+Teller|teller|#fff|56x24|zerbrechlich -brennbar -sitz
+Glas/Trinkglas|glas|#dff3ff|34x46|zerbrechlich -brennbar -sitz
+Tasse/Becher|glas.tasse|#fff #ff8a3a|42x42|zerbrechlich -brennbar -sitz
+Aschenbecher|teller|#889 #5a5a6a|44x20|-brennbar -sitz
+Teppich|platte|#a03a5a #ffd23f|170x20|-sitz
+Kissen/Kopfkissen|kasten.flach+rund|#ffe0ec|56x44|feder schlafplatz -sitz
+Decke/Bettdecke|platte|#5a8ad8|120x26|-sitz
+Vorhang/Gardine|kasten.gitter|#c8243a #a01a2a|90x150|schatten -sitz
+Spiegel|kasten.kabine|#ffd23f|60x110|zerbrechlich -sitz
+Fenster|kasten.fenster|#fff #a9e8ff|80x80|zerbrechlich -sitz
+Tür/Haustür|kasten.griff|#a9713c|70x130|-sitz fest
+Tresor/Safe/Geldschrank|kasten.safe|#6a7488 #99a3b8|90x94|metall geld schwer fest schloss -brennbar -sitz
+Kiste/Holzkiste/Box/Karton|kasten.kreuz|#c98b4a #8a5a2b|70x70|fest -sitz
+Metallkiste/Container|kasten.gitter|#4a8a9a #3a6a7a|150x90|fest metall schwer -brennbar -sitz
+Schatztruhe/Truhe/Schatz|kasten.truhe|#a9713c #ffd23f|90x70|geld fest -sitz
+Paket/Päckchen/Post|kasten.band|#d8a86a #f0d8a8|60x54|-sitz geschenk
+Geschenk/Überraschung|kasten.schleife+band|#e24f8a #ffe14d|56x56|geschenk -sitz
+Koffer|kasten.koffer|#7a4a2a|80x64|-sitz
+Geldkoffer|kasten.koffer|#33333f|80x64|geld -sitz
+Uhr/Wanduhr|uhr|#e2475f|50x54|technik -sitz -brennbar
+Wecker|uhr.wecker|#ff5a4a|50x56|technik laut -sitz -brennbar
+Sanduhr|uhr.sand|#ffd86a|40x64|-sitz magisch
+Rolex/Armbanduhr/Uhr Armband|uhr.arm|#ffd23f #e8b82a|40x64|geld kleidung -sitz -brennbar
+Fernseher/TV/Glotze/Bildschirm/Monitor|kasten.flach+schirm+antenne|#33333f #5ab8ff|110x90|technik strom unterhaltung -sitz -brennbar
+Handy/Smartphone/iPhone/Telefon|handy|#22242e #5ab8ff|32x58|technik strom unterhaltung -sitz -brennbar
+Altes Handy/Nokia/Burner Phone|handy.alt|#3a4a8a #a8d88a|28x58|technik waffe schwer -sitz -brennbar
+Laptop/Notebook|laptop|#99a3b8 #5ab8ff|80x56|technik strom unterhaltung -sitz -brennbar
+Computer/PC/Gaming PC|kasten.schirm+knoepfe|#22242e #a03ae8|54x84|technik strom unterhaltung -sitz -brennbar
+Tablet/iPad|kasten.schirm|#22242e #8ad8ff|52x66|technik strom unterhaltung -sitz -brennbar
+Konsole/Spielekonsole/Playstation/Xbox|kasten.flach+taste|#f4f6ff #3a6ad8|80x44|technik strom unterhaltung spiel -sitz -brennbar
+Controller/Gamepad|gamepad|#33333f|60x42|technik unterhaltung spiel -sitz -brennbar
+Spielautomat/Arcade/Zocker Automat|kasten.schirm+knoepfe|#e24f8a #ffe14d|80x140|technik strom unterhaltung spiel fest -sitz -brennbar
+Einarmiger Bandit/Glücksspielautomat|kasten.schirm+taste:777|#c8243a #ffe14d|80x130|technik geld spiel fest -sitz -brennbar
+Kamera/Fotoapparat|kamera|#33333f #e33|62x48|technik -sitz -brennbar
+Überwachungskamera|kamera|#dde2ee #e33|50x36|technik polizei -sitz -brennbar
+Radio|kasten.flach+box|#e2705a #ffe0b0|70x64|musik technik strom -sitz -brennbar
+Ghettoblaster/Boombox/Kassettenrekorder|kasten.flach+punkte|#33333f #ff5aa8|110x70|musik technik strom tanz -sitz -brennbar
+Lautsprecher/Box Musik/Musikbox/Boxen/JBL|kasten.box|#22242e #5a5a78|60x90|musik technik strom tanz fest -sitz -brennbar
+Soundanlage/Anlage/Bassbox|kasten.box|#15151f #a03ae8|110x160|musik technik strom tanz fest schwer -sitz -brennbar
+Kopfhörer/Airpods|kleid.brille|#fff #222|50x40|musik technik kleidung -sitz -brennbar
+Schallplatte/Vinyl/Platte|rund.kern|#22202e|50x50|musik -sitz
+Plattenspieler/DJ Pult/Turntable|instrument.dj|#33333f|130x70|musik tanz technik strom fest -sitz -brennbar
+Mikrofon/Mikro/Mic|stiel.mikro|#99a3b8 #22202e|24x60|mikro technik musik -sitz -brennbar
+Tonstudio/Studio/Mischpult|kasten.flach+knoepfe+taste|#33333f #5ad8a0|150x80|musik technik strom fest -sitz -brennbar
+Drucker|kasten.flach+schlitz|#dde2ee|80x60|technik nervt -sitz -brennbar
+Router/WLAN|kasten.flach+antenne+taste|#22242e|60x44|technik strom -sitz -brennbar
+Ventilator|stiel.kopf|#8ad8e8 #889|50x96|wind technik strom -sitz -brennbar
+Klimaanlage|kasten.flach+sparren|#f0f4ff #a8c8e8|100x54|kalt wind technik strom -sitz -brennbar
+Heizung|kasten.gitter|#f0f4ff #c8d0e0|100x64|heissluft metall -sitz -brennbar
+Geldautomat/Bankomat/ATM|kasten.schlitz+knoepfe|#3a6ad8 #fff|76x120|geld technik fest schwer -sitz -brennbar
+3D Drucker|kasten.kabine+taste|#33333f|76x80|technik magisch -sitz -brennbar
+; ---- MUSIK ----
+#instrument|#c8602a|70x90|musik brennbar
+Gitarre/Akustikgitarre
+E-Gitarre/Elektrogitarre/Bass|instrument.blitz|#a03ae8|72x92|strom
+Ukulele|instrument|#ffb03a|46x60
+Geige/Violine/Cello|instrument|#8a3a1a|50x70
+Schlagzeug/Trommel/Drums/Bongo|instrument.trommel|#e2372e #ffd23f|90x74|tanz
+Klavier/Piano/Flügel/Keyboard|instrument.klavier|#22202e|150x90|fest schwer
+Trompete/Tuba/Posaune|instrument.blas|#ffd23f|90x50|laut metall -brennbar
+Saxophon/Saxofon|instrument.sax|#ffc23a|58x84|metall -brennbar liebe
+Flöte/Blockflöte|instrument.floete|#c98b4a|74x18|schlangen
+Harfe|instrument.harfe|#ffd23f|90x120
+Didgeridoo|instrument.didge|#8a4a22 #ffd23f|150x40
+Vuvuzela/Megafon/Hupe|instrument.blas|#ffe14d|80x44|laut -brennbar
+Glocke/Kuhglocke|glocke|#ffd23f|44x46|laut metall -brennbar
+; ---- KLEIDUNG UND SCHMUCK ----
+#kleid|#4a8ad8|56x62|kleidung brennbar
+T-Shirt/Shirt/Hemd|kleid
+Weed-Shirt/Hanfshirt|kleid.blatt|#22242e
+Hoodie/Kapuzenpulli/Pulli/Pullover|kleid.kapuze|#5a5a78
+Trikot/Fußballtrikot|kleid:10|#fff #22202e
+Pufferjacke/Daunenjacke/Winterjacke/Jacke/Moncler|kleid.jacke+kapuze|#22252e #3a3f4e|64x66|warm
+Lederjacke|kleid.jacke|#2a2024 #4a3a3a||cool
+Anzug/Smoking|kleid.weste|#22242e #3a3f55||geld
+Trainingsanzug/Jogger/Jogginganzug|kleid.streifen|#22242e #fff
+Bademantel|kleid.jacke|#ffb0d0
+Hose/Jeans|kleid.hose|#3a5a9a|44x64
+Jogginghose|kleid.hose|#6a6a78|44x64
+Badehose/Shorts|kleid.hose|#ff8a3a|44x40
+Boxershorts/Unterhose/Schlüpfer/Unterbüx|kleid.unter+herz|#fff|52x44
+Weed-Boxershorts/Hanfunterhose|kleid.unter+blatt|#22242e|52x44
+Kleid/Abendkleid|kleid.kleid|#e24f8a|56x92
+Brautkleid|kleid.kleid|#fff|66x96|liebe
+Bikini/Badeanzug|kleid.unter|#ff5aa8|50x36
+Schuh/Sneaker/Turnschuh/Schuhe/Air Max/Jordans|kleid.schuh|#fff #e2372e|60x36|schnell
+Stiefel/Gummistiefel/Boots|kleid.schuh+hoch|#7a4a22|58x54
+High Heels/Stöckelschuh/Pumps|kleid.absatz|#e2375a|52x40|waffe
+Badelatschen/Adiletten/Schlappen/Flipflops|kleid.schuh|#3a6ad8 #fff|56x24
+Raketenschuhe/Raketenstiefel|kleid.schuh+hoch|#c8d0e0 #ff7a1a|60x54|luft heiss metall
+Socke/Socken/Tennissocken|kleid.socke|#fff #e2372e|38x44|stinkt
+Hut|kleid.zylinder|#7a4a22 #333|60x44
+Zylinder|kleid.zylinder|#22202e #c8243a|60x60|magisch
+Cowboyhut|kleid.cowboy|#a9713c|84x44
+Kappe/Cap/Basecap/Mütze|kleid.kappe|#e2372e|60x38
+Helm/Motorradhelm/Bauarbeiterhelm|kleid.kappe|#ffd23f|58x42|schutz -brennbar
+Krone|kleid.krone|#ffd23f #e2375a|58x44|geld metall -brennbar
+Sturmhaube/Skimaske/Balaclava/Shiesty|kleid.sturm|#22252e|44x50|tarnung
+Maske/Theatermaske|kleid.maske|#fff #22202e|56x46|tarnung
+Gasmaske/Bong Maske|kleid.maske|#4a5a4a #cfe|56x56|schutz
+Brille/Lesebrille|kleid.brille|#cfefff #333|60x26
+Sonnenbrille|kleid.brille|#22202e|60x26|cool
+Goldkette/Kette Gold/Bling/Halskette|kleid.kette:$|#ffd23f|50x56|geld cool metall -brennbar
+Hanfkette|kleid.kette:H|#5ad84a|50x56|cool
+Ring/Diamantring/Ehering|kleid.ring|#ffd23f #a8f0ff|34x42|geld liebe metall -brennbar
+Grillz/Goldzähne|kleid.krone|#ffd23f|34x20|geld cool metall -brennbar
+Handschuh/Handschuhe/Boxhandschuh|kleid.handschuh|#e2372e|44x46|waffe
+Tasche/Handtasche/Gucci Tasche/Bauchtasche|kleid.tasche|#a9713c|54x54|geld
+Rucksack|kleid.rucksack|#3a8a5a|52x62
+Schal|kleid.schal|#e2475f|54x54|warm
+Querbinder/Fliege Krawatte/Schleife|kleid.fliege|#e2372e|44x26
+Krawatte/Schlips|kleid.krawatte|#3a5ab8 #ffd23f|24x66
+Unsichtbarkeitsumhang/Tarnumhang/Umhang/Cape|kleid.kleid|#5a3a8a|66x90|magisch tarnung
+; ---- GELD, SPIEL, PARTY, ERWACHSENENKRAM ----
+#papier.geld:100|#7ad88a|64x40|geld brennbar
+Geld/Geldschein/Schein/Cash/Kohle Geld/Para/Mäuse/Moos/Bares
+Fünfhunderter/500 Euro|papier.geld:500|#c8a0e8
+Dollar/Dollarschein|papier.geld:$|#8ac88a
+Geldsack/Beute|sack:€|#c9a56a|66x70
+Geldbündel/Batzen/Geldregen/Million|papier.geld:1000|#5ac86a|80x54
+Münze/Goldmünze/Euro/Cent|papier.muenze:€|#ffd23f|36x36|metall -brennbar
+Bitcoin/Krypto|papier.muenze:₿|#ff9a2b|40x40|technik -brennbar
+Gold/Goldbarren|stein.barren|#ffd23f|66x40|metall schwer -brennbar
+Silber/Silberbarren|stein.barren|#d8e0ee|66x40|metall schwer -brennbar
+Diamant/Edelstein/Brillant|stein.edel|#8ae8ff|46x44|-brennbar
+Rubin|stein.edel|#ff3a5a|42x40|-brennbar
+Smaragd|stein.edel|#3ad87a|42x40|-brennbar
+Kreditkarte/Goldkarte|papier.karte:VIP|#33333f #ffd23f|52x38|technik
+Sparschwein|tier.spitz+dick+schnauze+kurz|#ff9ab8 #ffc8d8|60x44|zerbrechlich -brennbar
+Lottoschein/Los/Rubbellos|papier.klein:LOTTO|#ffe14d #e33|44x50|spiel
+Ticket/Eintrittskarte/Konzertkarte|papier.klein:TICKET|#ff9ad0|58x34|
+Spielkarte/Karten/Ass/Pokerkarten|papier.karte|#fff #22202e|34x48|spiel -geld
+Würfel|kasten.punkte|#fff #22202e|38x38|spiel -geld -brennbar
+Pokerchip/Jeton|rund.kern|#e2372e|34x34|spiel -brennbar
+Roulette|rund.punkte+kern|#c8243a #ffe14d|90x90|spiel tanz -brennbar
+Ball/Fußball|rund.fuss|#fff|46x46|spiel feder -geld -brennbar
+Basketball|rund.basket|#ff8a2a|46x46|spiel feder -geld -brennbar
+Tennisball|rund.tennis|#d8f03a|26x26|spiel feder -geld -brennbar
+Billardkugel/Achterkugel|rund.acht|#22202e|34x34|spiel -geld -brennbar
+Bowlingkugel|rund.punkte|#4a2a8a #15101f|46x46|spiel schwer waffe -geld -brennbar
+Golfschläger|stiel.golf|#c8d0e0 #889|26x92|spiel waffe metall -geld -brennbar
+Tischtennisschläger/Tennisschläger|stiel.kellebrett|#e2372e|40x60|spiel -geld
+Dartscheibe/Zielscheibe|rund.kern|#e2372e|64x64|spiel -geld
+Luftballon/Ballon|rund.stiel|#ff4a7a|44x52|fliegt spiel -geld -brennbar
+Teddy/Teddybär/Kuscheltier|bonbon.baer|#c98a4a|46x60|spiel liebe -geld
+Puppe|mensch.lang|#ff8ad0 #ff8ad0 #f0c8a8 #ffe08a|26x50|spiel -geld
+Zauberwürfel|kasten.knoepfe|#33333f #ff8a3a|38x38|spiel -geld -brennbar
+Brettspiel/Schach/Monopoly|kasten.gitter+sparren|#fff #22202e|60x60|spiel unterhaltung -geld
+Konfetti/Luftschlangen|haufen|#ff8ad0 #4ad8ff|60x40|tanz -geld
+Pinata/Piñata|tier.wolle+hals|#ff5aa8 #ffe14d|90x80|suess geschenk -geld
+Bierpong/Red Cup/Partybecher|glas|#e2372e|34x40|alkohol trinkbar spiel -geld
+Kondom/Gummi/Verhüterli/Pariser|kasten.flach+klein:SAFE|#e24f8a|40x40|schutz spiel -geld -brennbar
+Schwangerschaftstest|stiel.lampe|#fff #ff9ac0|14x50|nervt -geld -brennbar
+Kater/Hangover|wetter.wolke+blitz|#6a6a78 #ffe14d|100x76|schwebt nervt -geld -brennbar
+Mittelfinger/Stinkefinger|papier.finger|#e9b489 #4a8ad8|52x70|nervt -geld -brennbar
+Faust/Ghettofaust|papier.faust|#e9b489 #4a8ad8|54x56|waffe -geld -brennbar
+Zensurbalken/Zensiert/Zensur|zensur|#000|130x90|nervt schatten -geld -brennbar
+Knutschfleck/Kuss/Kussmund|herz|#e2375a|40x36|liebe -geld -brennbar
+Herz/Liebe|herz|#ff3a6a|54x50|liebe heilt -geld -brennbar
+Gebrochenes Herz/Liebeskummer|herz.riss|#a03a5a|54x50|nervt -geld -brennbar
+Strafzettel/Knöllchen/Bußgeld|papier|#fff #e33|40x46|nervt -geld
+Haftbefehl/Anzeige/Vorstrafe|papier.klein:HAFT|#f4ecd8 #c22|50x60|polizei nervt -geld
+Steuererklärung/Rechnung/Mahnung|papier|#fff #889|46x58|nervt langweilig -geld
+Klatschmagazin/Zeitung/Zeitschrift|papier.klein:NEWS|#f0ece0|54x62|unterhaltung -geld
+Buch/Roman/Lexikon/Duden|papier.buch:A–Z|#3a6ad8 #ffd23f|46x58|unterhaltung -geld
+Grow-Buch/Kifferbibel|papier.buch+blatt|#2a5a3a|48x60|unterhaltung -geld
+Zauberbuch|papier.buch:★|#5a2a8a #ffd23f|50x62|magisch -geld
+Brief/Liebesbrief/Post Brief|papier.brief|#fff #e2375a|58x40|liebe -geld
+Karte/Landkarte/Schatzkarte|papier|#f0d8a0 #a85a2a|62x54|-geld
+Stift/Bleistift/Kugelschreiber/Edding|stiel.stift|#ffd23f #ff9ac0|12x56|farbe -geld
+Flagge/Deutschlandflagge/Deutschlandfahne|papier.flagge+quer|#22202e #e2372e #ffd23f|80x96|-geld
+Weiße Flagge|papier.flagge|#fff|80x96|liebe -geld
+Piratenflagge|papier.flagge:☠|#22202e #fff|80x96|gruselig -geld
+Regenbogenflagge|papier.flagge+quer|#ff5a5a #ffe14d #4ab8ff|80x96|liebe -geld
+Schild/Verkehrsschild/Stoppschild|stiel.stopp|#e2372e #889|56x100|metall -geld -brennbar
+Ortsschild|stiel.stopp+eckig:STADT|#ffe14d #889 #222|90x90|metall -geld -brennbar
+Verbotsschild|stiel.stopp:NEIN|#e2372e #889|56x100|nervt metall -geld -brennbar
+; ---- GEBÄUDE UND GELÄNDE ----
+#haus|#ffe0a8 #c0473b|240x210|haus fest schwer
+Haus/Hütte/Bude/Einfamilienhaus
+Villa/Luxusvilla|haus|#fff4e0 #4a6ad8|300x240|geld
+Holzhütte/Schuppen/Blockhaus|haus|#a9713c #6a4422|180x150|brennbar
+Hochhaus/Wolkenkratzer/Plattenbau|haus.hoch|#8a94b8|170x420
+Schloss/Burg/Festung|haus.schloss|#a8b0c8 #a03a5a|340x260
+Kirche/Dom|haus.kirche|#e8e0d0 #5a6a8a|200x260
+Turm/Wachturm|haus.turm|#a8a0a0 #8a4a3a|110x280
+Eiffelturm/Funkturm|haus.eiffel|#8a7a6a|180x380|metall
+Pyramide|haus.pyramide|#e8c06a|280x200
+Iglu|haus.iglu|#e0f4ff|170x110|eis
+Zelt/Campingzelt/Tipi|haus.zelt|#ff9a3b #5a2a1a|150x110|brennbar schlafplatz -schwer
+Zirkuszelt/Zirkus/Festzelt|haus.zelt|#e2372e #ffe14d|300x220|tanz brennbar
+Späti/Kiosk/Trinkhalle/Laden/Supermarkt|haus.laden:SPÄTI|#4a5a9a #e2a02a|250x190|essbar trinkbar alkohol
+Dönerladen/Dönerbude/Imbiss|haus.laden:DÖNER|#e2705a #e2372e|250x190|essbar
+Club/Disco/Disko/Diskothek|haus.laden:CLUB|#3a2a6a #a03ae8|280x210|musik tanz alkohol
+Bar/Kneipe/Pub|haus.laden:BAR|#6a4a2a #3a7a4a|250x190|alkohol trinkbar
+Casino/Spielhalle/Spielothek|haus.laden:CASINO|#a01a3a #ffd23f|270x200|spiel geld
+Bankgebäude/Sparkasse|haus.laden:BANK|#c8d0e0 #4a6ad8|270x200|geld
+Krankenhaus/Klinik|haus.laden:KLINIK|#fff #e2475f|290x230|heilt
+Polizeiwache/Polizeirevier|haus.laden:POLIZEI|#a8b8e0 #2a4ad8|280x210|polizei
+Gefängnis/Knast/JVA|kasten.gitter|#8a90a0 #4a5060|250x190|polizei metall
+Schule/Uni/Universität|haus.laden:SCHULE|#e8b88a #a85a3a|290x220|langweilig
+Fabrik|haus.laden:FABRIK|#8a8a98 #6a5a5a|290x220|technik
+Gewächshaus|kasten.fenster|#8ad8b8 #cfffe8|230x150|licht pflanze zerbrechlich
+Scheune/Bauernhof/Stall|haus|#c8483a #6a4a3a|250x210|brennbar
+Brunnen/Springbrunnen|moebel.wanne|#a8b0b8|130x80|wasser -haus
+Brücke/Hängebrücke/Holzbrücke|platte.bruecke|#a9713c|520x90|-haus brennbar
+Lange Brücke/Riesenbrücke|platte.bruecke|#99a3b8|780x110|-haus metall
+Brett/Holzbrett/Planke/Bohle|platte|#c98b4a|260x22|-haus -schwer brennbar
+Balken/Holzbalken|platte|#a9713c|440x30|-haus brennbar
+Mauer/Wand/Steinmauer|platte.mauer|#c8705a #7a3a2e|60x170|-haus
+Zaun/Gartenzaun|platte.zaun|#e8c890 #c9a56a|170x70|-haus -schwer brennbar
+Rampe/Sprungschanze|platte.rampe|#c98b4a|170x90|-haus feder
+Treppe|platte.treppe|#a8b0b8|180x150|-haus leiter
+Säule|platte.saeule|#e8e4d8|56x190|-haus
+Rohr/Röhre/Pipeline|platte.rohr|#8a94a8|76x110|-haus metall
+Plattform/Podest/Bühne|platte|#6a5a9a|260x40|-haus tanz
+Schwebeplattform/Schwebende Plattform|platte|#5ad8e8|220x28|-haus -schwer schwebt magisch
+Schiene/Gleis/Gleise|platte.gleis|#7a4a2a|260x24|-haus metall
+Ziegel/Backstein|kasten.sparren|#c8603a #8a3a22|44x28|-haus -schwer waffe wurf
+Aufzug/Fahrstuhl|kasten.kabine|#99a3b8|90x140|-haus technik luft fahrzeug
+Riesenrad|riesenrad|#e24f8a #ffe14d|280x280|spiel
+Achterbahn|platte.gleis|#e2372e|420x70|spiel feder
+Karussell|haus.zelt|#ff8ad0 #ffe14d|190x170|spiel tanz
+Grab/Grabstein|kasten.rund+klein:RIP|#99a3a8|60x80|gruselig -haus
+Sarg|kasten.kreuz|#5a3a22 #3a2414|60x120|gruselig brennbar -haus
+Totenkopf/Schädel|schaedel|#f4f0e0|50x50|gruselig -haus -schwer -fest
+Knochen|schaedel.knochen|#f4f0e0|52x34|fleisch -haus -schwer -fest
+Falltür|platte|#5a4a3a|120x24|-haus
